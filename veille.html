@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veille — Kevin Cénécharles</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="cookie-banner" id="cookieBanner">
+  <div class="cookie-inner">
+    <p>🍪 Ce site utilise des cookies. Conformément au <a href="https://www.cnil.fr/fr/rgpd-de-quoi-parle-t-on" target="_blank">RGPD</a>, votre consentement est requis.</p>
+    <div class="cookie-btns"><button class="btn-cookie-no" onclick="refuseCookies()">Refuser</button><button class="btn-cookie-ok" onclick="acceptCookies()">Accepter</button></div>
+  </div>
+</div>
+<div class="progress-bar" id="progressBar"></div>
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">KC</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link">Accueil</a>
+      <a href="presentation.html" class="nav-link">Présentation</a>
+      <a href="competences.html" class="nav-link">Compétences</a>
+      <a href="stages.html" class="nav-link">Stages</a>
+      <a href="missions.html" class="nav-link">Missions</a>
+      <a href="veille.html" class="nav-link active">Veille</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <a href="CV_alternance.pdf" download class="nav-cv">CV ↓</a>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main class="page">
+  <div class="container">
+    <div class="page-header">
+      <span class="page-num">04 — Veille</span>
+      <h1>Veille Technologique</h1>
+      <p class="page-desc">Le Ballon Connecté dans le Rugby — IoT, IA et données en temps réel</p>
+    </div>
+
+    <div class="tabs reveal">
+      <button class="tab active" onclick="switchTab('v1',this)">Contexte</button>
+      <button class="tab" onclick="switchTab('v2',this)">Sources</button>
+      <button class="tab" onclick="switchTab('v3',this)">Présentation complète</button>
+      <button class="tab" onclick="switchTab('v4',this)">Tendances IA générative</button>
+      <button class="tab" onclick="switchTab('v5',this)">Cloud / DevOps</button>
+    </div>
+
+    <div id="v1" class="tab-panel active">
+      <div class="veille-cards reveal">
+        <div class="v-card">
+          <div class="v-icon">🏉</div>
+          <h3>Le Ballon Connecté dans le Rugby</h3>
+          <p>Sujet de ma veille technologique BTS SIO SLAM. Le ballon connecté intègre des capteurs IMU et BLE pour analyser trajectoires, rotations et impacts en temps réel. World Rugby a réalisé les premiers tests lors des championnats U20 en 2023.</p>
+        </div>
+        <div class="v-card">
+          <div class="v-icon">❓</div>
+          <h3>Problématique centrale</h3>
+          <p><strong>Comment les objets connectés et l'IA peuvent-ils améliorer la précision et la justice dans le sport ?</strong><br><br>Trois axes : précision technique · équité sportive · préservation de l'esprit du jeu.</p>
+        </div>
+        <div class="v-card">
+          <div class="v-icon">📡</div>
+          <h3>Technologies clés</h3>
+          <p>Capteurs IMU (accéléromètre, gyroscope, magnétomètre) · Bluetooth Low Energy (BLE) · GPS / Ultra-Wideband (UWB) · Edge Computing · Machine Learning · API REST temps réel.</p>
+        </div>
+        <div class="v-card">
+          <div class="v-icon">💻</div>
+          <h3>Lien BTS SIO SLAM</h3>
+          <p>Collecte de données IoT · Traitement algorithmique · API REST · Sécurité des données (RGPD) · Applications web de visualisation. Ce sujet illustre la convergence IoT + IA au cœur de nos compétences.</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="v2" class="tab-panel">
+      <div class="reveal">
+        <p style="font-size:.84rem;color:var(--text-m);margin-bottom:1.25rem;">Sources utilisées pour la veille sur le Ballon Connecté dans le Rugby :</p>
+        <div class="src-list">
+          <a href="https://www.world.rugby" target="_blank" class="src-item"><span>🌍</span><div><strong>World Rugby</strong><small>Smart Ball Initiative — Tests U20 2023</small></div><span>↗</span></a>
+          <a href="https://www.ffr.fr" target="_blank" class="src-item"><span>🇫🇷</span><div><strong>FFR</strong><small>Fédération Française de Rugby</small></div><span>↗</span></a>
+          <a href="https://www.rmcsport.fr" target="_blank" class="src-item"><span>📺</span><div><strong>RMC Sport</strong><small>Articles techniques IoT/IMU rugby</small></div><span>↗</span></a>
+          <a href="https://www.ouest-france.fr" target="_blank" class="src-item"><span>📰</span><div><strong>Ouest-France</strong><small>Décryptage ballon connecté</small></div><span>↗</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div id="v3" class="tab-panel">
+      <div class="reveal">
+        <div class="veille-pdf-wrapper">
+          <div class="veille-pdf-header">
+            <h3><span>📄</span> Présentation complète — Le Ballon Connecté dans le Rugby</h3>
+            <div style="display:flex;gap:.55rem;flex-wrap:wrap">
+              <a href="veille_ballon_connecte.pdf" target="_blank" class="btn-primary btn-sm">Ouvrir dans un onglet ↗</a>
+              <a href="veille_ballon_connecte.pdf" download class="btn-ghost btn-sm">Télécharger ↓</a>
+            </div>
+          </div>
+          <iframe class="veille-pdf-frame" src="veille_ballon_connecte.pdf" title="Veille — Le Ballon Connecté dans le Rugby"></iframe>
+        </div>
+      </div>
+    </div>
+
+    <div id="v4" class="tab-panel">
+      <div class="veille-cards reveal">
+        <div class="v-card">
+          <div class="v-icon">🤖</div>
+          <h3>IA générative : usages pour la veille technologique</h3>
+          <p>L'IA générative repose sur des modèles comme les GAN et les Transformers, capables de générer et transformer du contenu à partir de schémas appris. Elle est aujourd'hui exploitée pour automatiser une partie du travail de veille : résumés automatiques, traduction, synthèse de sources multiples et extraction structurée d'informations.</p>
+        </div>
+        <div class="v-card">
+          <div class="v-icon">🔎</div>
+          <h3>Du RAG aux usages avancés</h3>
+          <p>Au-delà des usages de base (résumé, traduction), les approches avancées type <strong>RAG (Retrieval Augmented Generation)</strong> permettent d'interroger des corpus spécialisés (brevets, publications techniques) et d'obtenir des réponses contextualisées en temps réel, avec une personnalisation poussée selon le domaine surveillé.</p>
+        </div>
+        <div class="v-card">
+          <div class="v-icon">📈</div>
+          <h3>Tendances actuelles</h3>
+          <p>Multiplication des agents IA autonomes capables d'enchaîner recherche, analyse et rédaction · montée des modèles multimodaux (texte, image, audio) · intégration croissante de l'IA générative dans les outils métiers (CRM, ERP, veille documentaire) · vigilance accrue sur la fiabilité des sources et les enjeux RGPD.</p>
+        </div>
+        <div class="v-card">
+          <div class="v-icon">🎓</div>
+          <h3>Source de référence</h3>
+          <p>Conférence en ligne « IA générative : usages et applications avancées pour la veille technologique », animée par des experts en Knowledge Management et intelligence stratégique.</p>
+        </div>
+      </div>
+      <p style="font-size:.84rem;color:var(--text-m);margin:1.5rem 0 1rem;">Source consultée :</p>
+      <div class="src-list">
+        <a href="https://www.techniques-ingenieur.fr/actualite/conferences-en-ligne/ia-generative-usages-et-applications-avancees-pour-la-veille-technologique/" target="_blank" class="src-item"><span>🎥</span><div><strong>Techniques de l'Ingénieur</strong><small>IA générative : usages et applications avancées pour la veille technologique</small></div><span>↗</span></a>
+      </div>
+    </div>
+
+    <div id="v5" class="tab-panel">
+      <div class="veille-cards reveal">
+        <div class="v-card">
+          <div class="v-icon">☁️</div>
+          <h3>Cloud & DevOps</h3>
+          <p>Le Cloud (IaaS, PaaS, SaaS) et les pratiques DevOps transforment la manière de développer, tester et livrer des applications. L'objectif : réduire le temps entre une idée et sa mise en production, tout en fiabilisant les déploiements grâce à l'automatisation.</p>
+        </div>
+        <div class="v-card">
+          <div class="v-icon">🦊</div>
+          <h3>GitLab : intégration & déploiement continus</h3>
+          <p>GitLab centralise gestion de code source, CI/CD, revue de code et suivi de projet. Les pipelines <strong>GitLab CI/CD</strong> (fichier <code>.gitlab-ci.yml</code>) automatisent build, tests et déploiement à chaque commit, ce qui limite les erreurs manuelles et accélère les livraisons.</p>
+        </div>
+        <div class="v-card">
+          <div class="v-icon">🐳</div>
+          <h3>Outils associés</h3>
+          <p>Conteneurisation avec Docker · orchestration avec Kubernetes · Infrastructure as Code (Terraform, Ansible) · registries d'images intégrées à GitLab · environnements de review apps pour tester chaque branche avant la mise en production.</p>
+        </div>
+        <div class="v-card">
+          <div class="v-icon">💻</div>
+          <h3>Lien BTS SIO SLAM</h3>
+          <p>Ces pratiques rejoignent directement le développement d'applications : versionning, automatisation des tests, déploiement d'API et d'applications web, sécurisation des environnements de production.</p>
+        </div>
+      </div>
+      <p style="font-size:.84rem;color:var(--text-m);margin:1.5rem 0 1rem;">Ressource utilisée :</p>
+      <div class="src-list">
+        <a href="https://about.gitlab.com/" target="_blank" class="src-item"><span>🦊</span><div><strong>GitLab</strong><small>Plateforme DevSecOps — CI/CD, déploiement applicatif</small></div><span>↗</span></a>
+      </div>
+    </div>
+
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <p>© 2026 Kevin Cénécharles — BTS SIO SLAM · Lycée Voillaume</p>
+    <div class="footer-links">
+      <a href="#" onclick="return false;">Mentions légales</a>
+      <a href="https://www.cnil.fr/fr/rgpd-de-quoi-parle-t-on" target="_blank">RGPD</a>
+      <a href="https://www.cnil.fr" target="_blank">CNIL</a>
+    </div>
+  </div>
+</footer>
+<div class="lightbox" id="lightbox" onclick="closeLightbox()"><img id="lbImg" src="" alt=""><button onclick="closeLightbox()">✕</button></div>
+<script src="main.js"></script>
+</body>
+</html>

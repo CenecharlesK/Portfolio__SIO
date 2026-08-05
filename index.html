@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kevin Cénécharles — Développeur Backend / Full Stack</title>
+  <meta name="description" content="Kevin Cénécharles, développeur Backend avec vision Full Stack. BTS SIO SLAM · Bachelor Ingénierie du Web (ESGI). Recherche alternance dès septembre 2026.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="cookie-gate" id="cookieGate">
+  <div class="cookie-gate-box">
+    <div class="cookie-gate-icon">🍪</div>
+    <h2>Ce site utilise des cookies</h2>
+    <p>Pour accéder au portfolio de Kevin Cénécharles, votre choix est requis. Conformément au <a href="https://www.cnil.fr/fr/rgpd-de-quoi-parle-t-on" target="_blank">RGPD</a>.</p>
+    <p class="cookie-gate-sub">Cookies strictement fonctionnels — aucune donnée à des fins publicitaires.</p>
+    <div class="cookie-gate-btns">
+      <button class="cg-btn-no" onclick="refuseCookies()">Refuser</button>
+      <button class="cg-btn-ok" onclick="acceptCookies()">Accepter et accéder</button>
+    </div>
+    <p class="cookie-gate-legal"><a href="https://www.cnil.fr" target="_blank">CNIL</a> · <a href="https://www.cnil.fr/fr/rgpd-de-quoi-parle-t-on" target="_blank">RGPD UE 2016/679</a></p>
+  </div>
+</div>
+
+<div class="progress-bar" id="progressBar"></div>
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">KC</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link active">Accueil</a>
+      <a href="presentation.html" class="nav-link">À propos</a>
+      <a href="competences.html" class="nav-link">Compétences</a>
+      <a href="stages.html" class="nav-link">Stages</a>
+      <a href="missions.html" class="nav-link">Projets</a>
+      <a href="veille.html" class="nav-link">Veille</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <a href="CV_alternance.pdf" download class="nav-cv">CV ↓</a>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main class="hero-page">
+  <div class="hero-bg"><div class="hero-grid"></div><div class="glow g1"></div><div class="glow g2"></div></div>
+  <div class="hero-content">
+    <span class="hero-tag">● Disponible pour une alternance — Septembre 2026</span>
+    <h1 class="hero-name"><span class="line-normal">Cénécharles</span><span class="line-accent" id="typedName">Kevin</span></h1>
+    <p class="hero-role">Développeur Backend · vision Full Stack</p>
+    <p class="hero-desc">Étudiant en BTS SIO SLAM, je poursuis en Bachelor Ingénierie du Web à l'ESGI. Deux stages en entreprise, plusieurs projets Laravel / PHP / Java / Python, et une conviction : construire des applications solides, sécurisées et bien documentées.</p>
+    <div class="hero-status">
+      <span><span class="dot green"></span>Recherche alternance Dev Web — Sept. 2026</span>
+      <span><span class="dot blue"></span>Bachelor Ingénierie du Web — ESGI</span>
+    </div>
+    <div class="hero-btns">
+      <a href="missions.html" class="btn-primary">Voir mes projets ↗</a>
+      <a href="CV_alternance.pdf" download class="btn-ghost">Télécharger mon CV ↓</a>
+      <a href="contact.html" class="btn-ghost">Me contacter</a>
+    </div>
+    <div class="hero-chips">
+      <span class="hi">PHP 8</span><span class="hi">Laravel</span><span>MySQL</span>
+      <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+      <span class="hi">Java</span><span>Python</span><span>C#</span><span>Git</span><span class="hi">MVC</span><span>API REST</span>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><strong>BTS SIO</strong><span>Option SLAM</span></div>
+      <div class="hero-stat"><strong>ESGI</strong><span>Bachelor Web</span></div>
+      <div class="hero-stat"><strong>2+</strong><span>Projets Full Stack</span></div>
+      <div class="hero-stat"><strong>2</strong><span>Stages entreprise</span></div>
+    </div>
+    <div class="hero-socials" style="margin-top:2rem;">
+      <a href="https://github.com/CenecharlesK" target="_blank">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        GitHub
+      </a>
+      <a href="https://www.linkedin.com/in/kevincenecharles" target="_blank">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        LinkedIn
+      </a>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p>© 2026 Kevin Cénécharles — BTS SIO SLAM · Lycée Voillaume · Aulnay-sous-Bois</p>
+    <div class="footer-links">
+      <a href="#" onclick="return false;">Mentions légales</a>
+      <a href="https://www.cnil.fr/fr/rgpd-de-quoi-parle-t-on" target="_blank">RGPD</a>
+      <a href="https://www.cnil.fr" target="_blank">CNIL</a>
+    </div>
+  </div>
+</footer>
+<div class="lightbox" id="lightbox" onclick="closeLightbox()"><img id="lbImg" src="" alt=""><button onclick="closeLightbox()">✕</button></div>
+<script src="main.js"></script>
+</body>
+</html>

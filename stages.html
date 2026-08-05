@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stages — Kevin Cénécharles</title>
+  <meta name="description" content="Stage SAPOSTULE (site e-commerce MANAYAN) et stage DSITN Mairie d'Aulnay-sous-Bois (application MAKA FISH).">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="cookie-gate" id="cookieGate">
+  <div class="cookie-gate-box">
+    <div class="cookie-gate-icon">🍪</div>
+    <h2>Ce site utilise des cookies</h2>
+    <p>Pour accéder au portfolio de Kevin Cénécharles, votre choix est requis. Conformément au <a href="https://www.cnil.fr/fr/rgpd-de-quoi-parle-t-on" target="_blank">RGPD</a>.</p>
+    <p class="cookie-gate-sub">Cookies strictement fonctionnels — aucune donnée à des fins publicitaires.</p>
+    <div class="cookie-gate-btns">
+      <button class="cg-btn-no" onclick="refuseCookies()">Refuser</button>
+      <button class="cg-btn-ok" onclick="acceptCookies()">Accepter et accéder</button>
+    </div>
+    <p class="cookie-gate-legal"><a href="https://www.cnil.fr" target="_blank">CNIL</a> · <a href="https://www.cnil.fr/fr/rgpd-de-quoi-parle-t-on" target="_blank">RGPD UE 2016/679</a></p>
+  </div>
+</div>
+<div class="progress-bar" id="progressBar"></div>
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">KC</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link">Accueil</a>
+      <a href="presentation.html" class="nav-link">À propos</a>
+      <a href="competences.html" class="nav-link">Compétences</a>
+      <a href="stages.html" class="nav-link active">Stages</a>
+      <a href="missions.html" class="nav-link">Projets</a>
+      <a href="veille.html" class="nav-link">Veille</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <a href="CV_alternance.pdf" download class="nav-cv">CV ↓</a>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main class="page">
+  <div class="container">
+    <div class="page-header">
+      <span class="page-num">02 — Stages</span>
+      <h1>Expériences en Entreprise</h1>
+      <p class="page-desc">Deux stages BTS SIO SLAM — 1ʳᵉ et 2ᵉ année, contexte, missions et compétences validées pour chacun</p>
+    </div>
+
+    <div class="tabs reveal">
+      <button class="tab active" onclick="switchTab('s1',this)">Stage 2ᵉ année — SAPOSTULE</button>
+      <button class="tab" onclick="switchTab('s2',this)">Stage 1ʳᵉ année — Mairie d'Aulnay</button>
+    </div>
+
+    <!-- ===== ONGLET SAPOSTULE ===== -->
+    <div id="s1" class="tab-panel active">
+      <div class="stage-card reveal">
+        <div class="stage-badge">📅 Janv. – Mars 2026 · 8 semaines</div>
+        <h3 class="stage-h3">SAPOSTULE — Site e-commerce MANAYAN</h3>
+        <p class="stage-sub">Verneuil-sur-Seine (78) · Stage de 2ᵉ année BTS SIO SLAM</p>
+        <div class="stage-meta">
+          <div class="sm-item"><span class="sm-label">Entreprise</span><strong>SAPOSTULE</strong></div>
+          <div class="sm-item"><span class="sm-label">Projet</span><strong>MANAYAN e-commerce</strong></div>
+          <div class="sm-item"><span class="sm-label">Stack</span><strong>HTML · CSS · JS · PHP · API</strong></div>
+          <div class="sm-item"><span class="sm-label">Durée</span><strong>8 semaines</strong></div>
+        </div>
+        <div class="content-block">
+          <p>Développement et optimisation du site e-commerce <strong>MANAYAN</strong> — Hair Tea naturels, boutique bilingue FR/EN, 50 produits, intégration API REST, responsive mobile-first, SEO, tests QA et documentation.</p>
+        </div>
+
+        <!-- CONTEXTE / MISSIONS / TECHNOS -->
+        <div class="ps-grid">
+          <div class="ps-card">
+            <span class="ps-eyebrow">Contexte</span>
+            <p>Le site MANAYAN, une boutique Hair Tea naturel, avait besoin d'une refonte complète : version Figma incomplète, sans boutique fonctionnelle ni conformité RGPD.</p>
+          </div>
+          <div class="ps-card solution">
+            <span class="ps-eyebrow">Missions</span>
+            <p>Refonte des pages, mise en place de 50 produits avec panier dynamique, pages légales, SEO, corrections mobile, tests QA et connexion du formulaire de contact.</p>
+          </div>
+          <div class="ps-card architecture">
+            <span class="ps-eyebrow">Technologies</span>
+            <p>HTML5 · CSS3 · JavaScript · PHP · API REST · EmailJS · hébergement GitHub Pages.</p>
+          </div>
+        </div>
+
+        <!-- 8 SEMAINES -->
+        <div class="ms-title reveal" style="margin-bottom:.85rem;">Programme du stage — 8 semaines</div>
+        <div class="stage-8weeks reveal">
+          <div class="sw-item"><div class="sw-num">S1</div><div class="sw-content"><div class="sw-dates">19–25 jan</div><h4>Analyse &amp; cadrage</h4><p>Analyse complète MANAYAN, identification des 10 améliorations prioritaires (UX, SEO, mobile).</p></div></div>
+          <div class="sw-item"><div class="sw-num">S2</div><div class="sw-content"><div class="sw-dates">26 jan–1 fév</div><h4>Structure &amp; pages</h4><p>Refonte Home, Shop, About, Contact. Amélioration des textes et hiérarchie visuelle.</p></div></div>
+          <div class="sw-item"><div class="sw-num">S3</div><div class="sw-content"><div class="sw-dates">2–8 fév</div><h4>Pages légales</h4><p>Mentions légales, CGV, politique de confidentialité. Conformité RGPD.</p></div></div>
+          <div class="sw-item"><div class="sw-num">S4</div><div class="sw-content"><div class="sw-dates">9–15 fév</div><h4>SEO</h4><p>Correction H1/H2, title, meta description sur toutes les pages clés.</p></div></div>
+          <div class="sw-item"><div class="sw-num">S5</div><div class="sw-content"><div class="sw-dates">16–22 fév</div><h4>Mobile &amp; UX</h4><p>8 corrections mobile (menu, marges, boutons, CTA). Amélioration hero section.</p></div></div>
+          <div class="sw-item"><div class="sw-num">S6</div><div class="sw-content"><div class="sw-dates">23 fév–1 mar</div><h4>Performance</h4><p>Optimisation images, suppression éléments inutiles, amélioration fluidité.</p></div></div>
+          <div class="sw-item"><div class="sw-num">S7</div><div class="sw-content"><div class="sw-dates">2–8 mar</div><h4>Tests &amp; qualité</h4><p>Tests complets : liens, boutons, formulaires, responsive. Tableau QA, corrections bugs.</p></div></div>
+          <div class="sw-item"><div class="sw-num">S8</div><div class="sw-content"><div class="sw-dates">9–15 mar</div><h4>Dossier BTS SIO</h4><p>Rassemblement des preuves, rédaction du bilan, préparation dossier école.</p></div></div>
+        </div>
+
+        <!-- AVANT / APRÈS ORIGINAL -->
+        <div class="avap-section reveal">
+          <div class="avap-title">Résultat — Avant / Après stage</div>
+          <div class="avap-grid">
+            <div class="avap-col">
+              <div class="avap-badge avap-avant">AVANT — Version Figma</div>
+              <img src="img/manayan.png" alt="MANAYAN avant" class="avap-img" onclick="openLightbox(this.src)">
+              <p class="avap-desc">Version Figma de départ — sans boutique complète ni fonctionnalités avancées</p>
+              <a href="https://scout-buzz-15590094.figma.site" target="_blank" class="btn-ghost btn-sm" style="margin-top:.4rem">Site original ↗</a>
+            </div>
+            <div class="avap-divider"><div class="avap-arr">→</div><span>8 semaines</span></div>
+            <div class="avap-col">
+              <div class="avap-badge avap-apres">APRÈS — Accueil</div>
+              <img src="img/manayan_apres_accueil.png" alt="MANAYAN accueil après" class="avap-img" onclick="openLightbox(this.src)">
+              <p class="avap-desc">Hero Hair Tea Naturel — navigation bilingue FR/EN, CTA, témoignages</p>
+            </div>
+            <div class="avap-col">
+              <div class="avap-badge avap-apres">APRÈS — Boutique</div>
+              <img src="img/manayan_apres_boutique.png" alt="MANAYAN boutique après" class="avap-img" onclick="openLightbox(this.src)">
+              <p class="avap-desc">50 produits, tri/filtre, promotions -33%, panier dynamique</p>
+            </div>
+          </div>
+          <div style="margin-top:1rem;display:flex;gap:.65rem;flex-wrap:wrap;">
+            <a href="https://cenecharlesk.github.io/Site_Manayan/" target="_blank" class="btn-primary">Voir le site final ↗</a>
+            <a href="https://github.com/CenecharlesK" target="_blank" class="btn-ghost">GitHub ↗</a>
+          </div>
+        </div>
+
+        <!-- =============================================
+             SECTION EMAILJS
+             ============================================= -->
+        <div class="ejs-section reveal">
+          <div class="ms-title" style="margin-bottom:1.25rem;">Connexion EmailJS — Réception des données du formulaire de contact</div>
+
+          <div class="ejs-intro">
+            <div class="ejs-intro-head">
+              <span style="font-size:1.3rem;">📧</span>
+              <strong>Pourquoi EmailJS ?</strong>
+            </div>
+            <p>
+              <strong>EmailJS</strong> est un service qui permet d'envoyer des emails directement depuis JavaScript,
+              <strong>sans serveur backend</strong>. Le site MANAYAN étant hébergé sur
+              <strong>GitHub Pages</strong> (hébergement statique uniquement), il était impossible d'utiliser
+              un script PHP classique pour traiter le formulaire de contact.
+              EmailJS joue le rôle d'intermédiaire : il reçoit les données du formulaire et les envoie
+              par email à la boîte de destination, grâce à des clés d'API côté client.
+            </p>
+          </div>
+
+          <div class="ejs-timeline">
+
+            <!-- 01 — Création compte -->
+            <div class="ejs-item">
+              <div class="ejs-num">01</div>
+              <div class="ejs-body">
+                <div class="ejs-body-title">Création du compte EmailJS &amp; confirmation email</div>
+                <p>
+                  Première étape : inscription sur <strong>emailjs.com</strong> avec l'adresse Gmail du projet.
+                  EmailJS exige une <strong>confirmation d'adresse</strong> avant d'accéder au tableau de bord.
+                  Sans valider cette étape, aucune fonctionnalité n'est accessible.
+                </p>
+                <img src="img/connexion_emailjs.png" alt="EmailJS — Email Confirmation Required">
+                <p>
+                  La page affiche <em>"Email Confirmation Required"</em> — un email a été envoyé à
+                  <strong>cenecharles.kevin.sio@gmail.com</strong>. Il faut cliquer sur le lien de validation
+                  reçu (vérifier aussi les spams) pour activer le compte.
+                </p>
+                <div class="ejs-tags"><span>EmailJS</span><span>Inscription</span><span>Confirmation email</span></div>
+              </div>
+            </div>
+
+            <!-- 02 — Dashboard & Template -->
+            <div class="ejs-item">
+              <div class="ejs-num">02</div>
+              <div class="ejs-body">
+                <div class="ejs-body-title">Configuration du service Gmail &amp; création du template</div>
+                <p>
+                  Après connexion, deux éléments sont à configurer dans le dashboard :
+                  un <strong>Email Service</strong> (connexion Gmail) et un <strong>Email Template</strong>
+                  qui définit le format de l'email reçu. Le template utilise des variables dynamiques
+                  qui correspondent exactement aux champs du formulaire HTML.
+                </p>
+                <img src="img/emailjs.png" alt="Dashboard EmailJS — Template avec variables from_name, from_email, phone, message, subject_label">
+                <p>
+                  Le template contient les variables
+                  <code class="ejs-inline-code">{{name}}</code>,
+                  <code class="ejs-inline-code">{{from_email}}</code>,
+                  <code class="ejs-inline-code">{{phone}}</code>,
+                  <code class="ejs-inline-code">{{subject_label}}</code> et
+                  <code class="ejs-inline-code">{{message}}</code>.
+                  Chaque variable doit correspondre exactement à la clé utilisée dans l'appel JavaScript.
+                  L'email de destination est <strong>cenecharles.kevin.sio@gmail.com</strong>.
+                  Le quota affiché : <strong>200 requests left</strong> (plan gratuit mensuel).
+                </p>
+                <div class="ejs-tags"><span>Email Service</span><span>Template</span><span>Variables</span><span>Gmail</span></div>
+              </div>
+            </div>
+
+            <!-- 03 — Clés API -->
+            <div class="ejs-item">
+              <div class="ejs-num">03</div>
+              <div class="ejs-body">
+                <div class="ejs-body-title">Intégration des 3 clés API dans le JavaScript</div>
+                <p>
+                  EmailJS fournit trois identifiants indispensables à déclarer dans le code JS :
+                  la <strong>Public Key</strong>, le <strong>Service ID</strong> et le <strong>Template ID</strong>.
+                </p>
+                <img src="img/connexion.png" alt="VS Code — EMAILJS_PUBLIC_KEY, SERVICE_ID, TEMPLATE_ID — IDs CORRECTS">
+                <div class="ejs-code"><span class="c-cmt">/* =============================================
+   ✅  EMAILJS — IDs CORRECTS
+   ============================================= */</span>
+<span class="c-kw">const</span> <span class="c-var">EMAILJS_PUBLIC_KEY</span>  = <span class="c-str">'WCPpKur7CNMuhHaMB'</span>;
+<span class="c-kw">const</span> <span class="c-var">EMAILJS_SERVICE_ID</span>  = <span class="c-str">'service_manayan'</span>;
+<span class="c-kw">const</span> <span class="c-var">EMAILJS_TEMPLATE_ID</span> = <span class="c-str">'template_lv8jqms'</span>;</div>
+                <p>
+                  — <strong>Public Key</strong> → section <em>Account → API Keys</em> du dashboard.<br>
+                  — <strong>Service ID</strong> → section <em>Email Services</em> (identifiant du service Gmail).<br>
+                  — <strong>Template ID</strong> → section <em>Email Templates</em> (identifiant du template).
+                </p>
+                <div class="ejs-tags"><span>Public Key</span><span>Service ID</span><span>Template ID</span><span>JavaScript</span></div>
+              </div>
+            </div>
+
+            <!-- 04 — ERREUR 400 -->
+            <div class="ejs-item">
+              <div class="ejs-num err">⚠</div>
+              <div class="ejs-body is-err">
+                <div class="ejs-body-title">❌ Erreur rencontrée — Mauvais Service ID (HTTP 400)</div>
+                <p>
+                  Lors des premiers tests, la console Firefox affichait une erreur répétée.
+                  Toutes les requêtes EmailJS retournaient un <strong>status 400</strong>.
+                </p>
+                <div class="ejs-err-box">
+                  <div class="box-lbl">🔴 Console Firefox — DevTools</div>
+                  <p>Object { status: 400, text: "The service ID not found. To find this ID, visit https://dashboard.emailjs.com/admin" }</p>
+                </div>
+                <img src="img/erreur.png" alt="Console Firefox — Erreur EmailJS status 400 service ID not found">
+                <p>
+                  <strong>Cause :</strong> j'avais copié le <strong>Template ID</strong> dans la constante
+                  <code class="ejs-inline-code red">EMAILJS_SERVICE_ID</code> au lieu du <strong>Service ID</strong>.
+                  Ces deux identifiants ont un format similaire et sont faciles à intervertir dans le dashboard.
+                  Les requêtes
+                  <code class="ejs-inline-code">POST api.emailjs.com/api/v1.0/email/send</code>
+                  échouaient toutes — le service demandé n'existait pas.
+                </p>
+                <p>
+                  <strong>Solution :</strong> retourner dans le dashboard → <em>Email Services</em>,
+                  copier l'identifiant correct (<code class="ejs-inline-code">service_manayan</code>)
+                  et remplacer la mauvaise valeur dans le fichier JS.
+                </p>
+                <div class="ejs-tags">
+                  <span class="t-red">HTTP 400</span>
+                  <span class="t-red">Service ID incorrect</span>
+                  <span>Debug console</span>
+                  <span>DevTools Firefox</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 05 — Avant / Après correction -->
+            <div class="ejs-item">
+              <div class="ejs-num ok">✓</div>
+              <div class="ejs-body is-ok">
+                <div class="ejs-body-title">✅ Correction &amp; Résultat — Avant / Après</div>
+                <p>
+                  Après avoir remplacé le mauvais Service ID par le bon,
+                  les requêtes EmailJS retournent un <strong>HTTP 200</strong>
+                  et les emails arrivent correctement dans la boîte mail.
+                </p>
+                <div class="ejs-avap">
+                  <div class="ejs-avap-col">
+                    <span class="ejs-avap-lbl avant">❌ Avant — erreur 400</span>
+                    <img src="img/erreur.png" alt="Avant — Erreur EmailJS status 400" style="width:100%;border-radius:var(--r);border:1px solid rgba(239,83,80,.3);display:block;cursor:zoom-in;transition:.3s;" onclick="openLightbox(this.src)">
+                    <p class="ejs-avap-desc">Console : erreur 400 répétée. Template ID copié à la place du Service ID. Le formulaire semblait fonctionner côté UI mais n'envoyait aucun email.</p>
+                  </div>
+                  <div class="ejs-avap-arr">→</div>
+                  <div class="ejs-avap-col">
+                    <span class="ejs-avap-lbl apres">✅ Après — HTTP 200</span>
+                    <img src="img/connexion.png" alt="Après — EmailJS IDs corrects dans VS Code" style="width:100%;border-radius:var(--r);border:1px solid rgba(79,209,197,.3);display:block;cursor:zoom-in;transition:.3s;" onclick="openLightbox(this.src)">
+                    <p class="ejs-avap-desc">Service ID corrigé : <code class="ejs-inline-code">service_manayan</code>. Requêtes → 200 OK. Dashboard EmailJS affiche 200 requests left — connexion active.</p>
+                  </div>
+                </div>
+                <div class="ejs-ok-box">
+                  <div class="box-lbl">✅ Résultat final</div>
+                  <p>Le formulaire de contact envoie correctement les données. Les emails arrivent sur <strong>cenecharles.kevin.sio@gmail.com</strong> avec le nom, l'adresse email, le téléphone et le message de l'expéditeur.</p>
+                </div>
+                <div class="ejs-tags">
+                  <span class="t-green">HTTP 200 OK</span>
+                  <span class="t-green">Email reçu</span>
+                  <span>EmailJS</span>
+                  <span>Formulaire fonctionnel</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 06 — Code emailjs.send() -->
+            <div class="ejs-item">
+              <div class="ejs-num">06</div>
+              <div class="ejs-body">
+                <div class="ejs-body-title">Code d'appel EmailJS — Structure de l'envoi JS</div>
+                <p>
+                  La méthode <code class="ejs-inline-code">emailjs.send()</code> prend le Service ID,
+                  le Template ID et un objet contenant les variables du template.
+                </p>
+                <div class="ejs-code"><span class="c-cmt">// Initialisation avec la Public Key</span>
+<span class="c-fn">emailjs</span>.<span class="c-fn">init</span>(<span class="c-var">EMAILJS_PUBLIC_KEY</span>);
+
+<span class="c-cmt">// Envoi lors de la soumission du formulaire</span>
+<span class="c-fn">emailjs</span>.<span class="c-fn">send</span>(
+  <span class="c-var">EMAILJS_SERVICE_ID</span>,   <span class="c-cmt">// 'service_manayan'</span>
+  <span class="c-var">EMAILJS_TEMPLATE_ID</span>,  <span class="c-cmt">// 'template_lv8jqms'</span>
+  {
+    <span class="c-var">name</span>         : formData.<span class="c-fn">get</span>(<span class="c-str">'name'</span>),
+    <span class="c-var">from_name</span>    : formData.<span class="c-fn">get</span>(<span class="c-str">'name'</span>),
+    <span class="c-var">from_email</span>   : formData.<span class="c-fn">get</span>(<span class="c-str">'email'</span>),
+    <span class="c-var">email</span>        : formData.<span class="c-fn">get</span>(<span class="c-str">'email'</span>),
+    <span class="c-var">phone</span>        : formData.<span class="c-fn">get</span>(<span class="c-str">'phone'</span>),
+    <span class="c-var">subject_label</span>: formData.<span class="c-fn">get</span>(<span class="c-str">'subject'</span>),
+    <span class="c-var">message</span>      : formData.<span class="c-fn">get</span>(<span class="c-str">'message'</span>)
+  }
+).<span class="c-fn">then</span>(res =&gt; {
+  <span class="c-cmt">// ✅ Succès — status 200</span>
+  <span class="c-fn">showSuccess</span>(<span class="c-str">'Message envoyé avec succès !'</span>);
+}).<span class="c-fn">catch</span>(err =&gt; {
+  <span class="c-cmt">// ❌ Erreur — ex: 400 si mauvais Service ID</span>
+  <span class="c-fn">showError</span>(<span class="c-str">'Erreur lors de l\'envoi.'</span>);
+});</div>
+                <p>
+                  Chaque clé de l'objet doit correspondre exactement aux
+                  <code class="ejs-inline-code">{{variables}}</code> du template EmailJS.
+                  Si une variable est mal nommée, le champ apparaît vide dans l'email reçu.
+                </p>
+                <div class="ejs-tags"><span>emailjs.send()</span><span>Promise .then/.catch</span><span>Variables template</span></div>
+              </div>
+            </div>
+
+          </div><!-- fin ejs-timeline -->
+
+          <!-- Récap -->
+          <div class="ejs-summary">
+            <div class="ejs-sum-card">
+              <div class="ejs-sum-icon">📝</div>
+              <div class="ejs-sum-title">Compte créé</div>
+              <div class="ejs-sum-desc">Inscription &amp; confirmation sur emailjs.com</div>
+            </div>
+            <div class="ejs-sum-card">
+              <div class="ejs-sum-icon">📋</div>
+              <div class="ejs-sum-title">Template configuré</div>
+              <div class="ejs-sum-desc">Variables {{name}}, {{message}}, {{email}}… liées au formulaire</div>
+            </div>
+            <div class="ejs-sum-card">
+              <div class="ejs-sum-icon">🔑</div>
+              <div class="ejs-sum-title">3 clés intégrées</div>
+              <div class="ejs-sum-desc">Public Key · Service ID · Template ID dans le JS</div>
+            </div>
+            <div class="ejs-sum-card" style="border-color:rgba(239,83,80,.25);">
+              <div class="ejs-sum-icon">🐛</div>
+              <div class="ejs-sum-title">Erreur corrigée</div>
+              <div class="ejs-sum-desc">Service ID incorrect → remplacé par le bon identifiant</div>
+            </div>
+            <div class="ejs-sum-card" style="border-color:rgba(79,209,197,.25);">
+              <div class="ejs-sum-icon">✅</div>
+              <div class="ejs-sum-title">100% fonctionnel</div>
+              <div class="ejs-sum-desc">Emails reçus sur Gmail · HTTP 200 OK</div>
+            </div>
+          </div>
+
+        </div>
+        <!-- FIN SECTION EMAILJS -->
+
+        <div class="comp-block reveal" style="margin-top:1.25rem;">
+          <h4 style="font-size:.82rem;margin-bottom:.5rem;">Compétences BTS validées</h4>
+          <div class="comp-chips">
+            <span>✓ Développement web</span><span>✓ Intégration API</span>
+            <span>✓ Tests QA</span><span>✓ Documentation</span><span>✓ Mode projet</span>
+            <span>✓ Présence en ligne</span><span>✓ Connexion EmailJS</span><span>✓ Débogage</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- FIN ONGLET SAPOSTULE -->
+
+    <!-- ===== ONGLET DSITN ===== -->
+    <div id="s2" class="tab-panel">
+      <div class="stage-card reveal">
+        <div class="stage-badge">📅 1ᵉʳ – 28 juin 2025 · 4 semaines</div>
+        <h3 class="stage-h3">DSITN — Mairie d'Aulnay-sous-Bois</h3>
+        <p class="stage-sub">Aulnay-sous-Bois (93) · Stage de 1ʳᵉ année BTS SIO SLAM</p>
+        <div class="stage-meta">
+          <div class="sm-item"><span class="sm-label">Organisme</span><strong>DSITN — Mairie d'Aulnay</strong></div>
+          <div class="sm-item"><span class="sm-label">Projet</span><strong>Application MAKA FISH</strong></div>
+          <div class="sm-item"><span class="sm-label">Stack</span><strong>Python · Binôme</strong></div>
+          <div class="sm-item"><span class="sm-label">Durée</span><strong>4 semaines</strong></div>
+        </div>
+        <div class="content-block">
+          <p>Conception et développement en Python d'une application de gestion de fiches sanitaires et photos d'identité d'enfants. Réalisé en binôme à la Direction des Systèmes d'Information et du Numérique de la Mairie d'Aulnay-sous-Bois.</p>
+        </div>
+        <div class="ps-grid">
+          <div class="ps-card">
+            <span class="ps-eyebrow">Contexte</span>
+            <p>La mairie gérait manuellement l'association entre fiches sanitaires et photos d'identité des enfants inscrits — un processus lent et source d'erreurs.</p>
+          </div>
+          <div class="ps-card solution">
+            <span class="ps-eyebrow">Missions</span>
+            <p>Analyse des besoins, conception d'un script Python automatisant l'association fiche ↔ photo via un identifiant commun, interface graphique Tkinter, tests.</p>
+          </div>
+          <div class="ps-card architecture">
+            <span class="ps-eyebrow">Technologies</span>
+            <p>Python · bibliothèques csv, os, shutil · Tkinter (interface graphique) · travail en binôme.</p>
+          </div>
+        </div>
+        <div class="steps-row reveal">
+          <div class="step"><div class="step-num">1</div><h4>Analyse</h4><p>Recueil besoins utilisateurs · Flux de données · Logique applicative · Diagramme UML</p><div class="step-tags"><span>Analyse</span><span>UML</span></div></div>
+          <div class="step-arrow">→</div>
+          <div class="step"><div class="step-num">2</div><h4>Développement Python</h4><p>Application MAKA FISH en binôme · Liaison fiches sanitaires ↔ photos d'identité</p><div class="step-tags"><span>Python</span><span>Binôme</span></div></div>
+          <div class="step-arrow">→</div>
+          <div class="step"><div class="step-num">3</div><h4>Tests &amp; Livraison</h4><p>Tests fonctionnels · Ajustements · Présentation au tuteur de stage</p><div class="step-tags"><span>Tests</span><span>Livraison</span></div></div>
+        </div>
+        <div class="comp-block reveal" style="margin-top:1.25rem;">
+          <h4 style="font-size:.82rem;margin-bottom:.5rem;">Compétences BTS validées</h4>
+          <div class="comp-chips">
+            <span>✓ Gérer le patrimoine informatique</span><span>✓ Répondre aux incidents</span>
+            <span>✓ Travailler en mode projet</span><span>✓ Mettre à disposition un service</span>
+            <span>✓ Organiser son dév. professionnel</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- FIN ONGLET DSITN -->
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p>© 2026 Kevin Cénécharles — BTS SIO SLAM · Lycée Voillaume</p>
+    <div class="footer-links">
+      <a href="#" onclick="return false;">Mentions légales</a>
+      <a href="https://www.cnil.fr/fr/rgpd-de-quoi-parle-t-on" target="_blank">RGPD</a>
+      <a href="https://www.cnil.fr" target="_blank">CNIL</a>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()"><img id="lbImg" src="" alt=""><button onclick="closeLightbox()">✕</button></div>
+<script src="main.js"></script>
+</body>
+</html>

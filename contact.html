@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Kevin Cénécharles</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="cookie-gate" id="cookieGate">
+  <div class="cookie-gate-box">
+    <div class="cookie-gate-icon">🍪</div>
+    <h2>Ce site utilise des cookies</h2>
+    <p>Pour accéder au portfolio de Kevin Cénécharles, votre choix est requis. Conformément au <a href="https://www.cnil.fr/fr/rgpd-de-quoi-parle-t-on" target="_blank">RGPD</a>.</p>
+    <p class="cookie-gate-sub">Cookies strictement fonctionnels — aucune donnée à des fins publicitaires.</p>
+    <div class="cookie-gate-btns">
+      <button class="cg-btn-no" onclick="refuseCookies()">Refuser</button>
+      <button class="cg-btn-ok" onclick="acceptCookies()">Accepter et accéder</button>
+    </div>
+    <p class="cookie-gate-legal"><a href="https://www.cnil.fr" target="_blank">CNIL</a> · <a href="https://www.cnil.fr/fr/rgpd-de-quoi-parle-t-on" target="_blank">RGPD UE 2016/679</a></p>
+  </div>
+</div>
+
+</div>
+<div class="progress-bar" id="progressBar"></div>
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">KC</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link">Accueil</a>
+      <a href="presentation.html" class="nav-link">Présentation</a>
+      <a href="competences.html" class="nav-link">Compétences</a>
+      <a href="stages.html" class="nav-link">Stages</a>
+      <a href="missions.html" class="nav-link">Missions</a>
+      <a href="veille.html" class="nav-link">Veille</a>
+      <a href="contact.html" class="nav-link active">Contact</a>
+    </nav>
+    <a href="CV_alternance.pdf" download class="nav-cv">CV ↓</a>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main class="page">
+  <div class="container">
+    <div class="page-header">
+      <span class="page-num">05 — Contact</span>
+      <h1>Me Contacter</h1>
+      <p class="page-desc">Disponible pour alternance, stage ou échange — Septembre 2026</p>
+    </div>
+    <div class="contact-layout">
+      <div class="contact-left reveal">
+        <div class="contact-cards">
+          <a href="tel:+33782569892" class="c-card"><span>📱</span><div><span class="c-label">Téléphone</span><span class="c-val">07 82 56 98 92</span></div></a>
+          <a href="mailto:cenecharles.kevin.sio@gmail.com" class="c-card"><span>📧</span><div><span class="c-label">Email</span><span class="c-val">cenecharles.kevin.sio@gmail.com</span></div></a>
+          <div class="c-card"><span>📍</span><div><span class="c-label">Localisation</span><span class="c-val">Aulnay-sous-Bois (93) — Île-de-France</span></div></div>
+          <a href="https://www.linkedin.com/in/kevincenecharles" target="_blank" class="c-card"><span>💼</span><div><span class="c-label">LinkedIn</span><span class="c-val">linkedin.com/in/kevincenecharles</span></div></a>
+          <a href="https://github.com/CenecharlesK" target="_blank" class="c-card"><span>💻</span><div><span class="c-label">GitHub</span><span class="c-val">github.com/CenecharlesK</span></div></a>
+          <a href="https://cenecharlesk.github.io/portfolio_bts/" target="_blank" class="c-card"><span>🌐</span><div><span class="c-label">Portfolio en ligne</span><span class="c-val">cenecharlesk.github.io/portfolio_bts/</span></div></a>
+        </div>
+        <div class="avail-box">
+          <h4>🔎 En recherche active</h4>
+          <p>Alternance développement web — Septembre 2026</p>
+          <p>Licence Informatique — Septembre 2026</p>
+          <p>Permis B · Aulnay-sous-Bois (93)</p>
+        </div>
+        <div class="cv-btns">
+          <a href="CV_alternance.pdf" target="_blank" class="btn-primary">Consulter mon CV</a>
+          <a href="CV_alternance.pdf" download class="btn-ghost">Télécharger ↓</a>
+        </div>
+      </div>
+      <div class="contact-right reveal">
+        <form id="contactForm">
+          <h3>Envoyez-moi un message</h3>
+          <div class="form-row">
+            <div class="form-group"><label>Nom complet</label><input type="text" placeholder="Votre nom" required></div>
+            <div class="form-group"><label>Email</label><input type="email" placeholder="votre@email.fr" required></div>
+          </div>
+          <div class="form-group"><label>Sujet</label><input type="text" placeholder="Objet du message" required></div>
+          <div class="form-group"><label>Message</label><textarea rows="6" placeholder="Votre message…" required></textarea></div>
+          <button type="submit" class="btn-primary btn-full">Envoyer ↗</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <p>© 2026 Kevin Cénécharles — BTS SIO SLAM · Lycée Voillaume · Aulnay-sous-Bois</p>
+    <div class="footer-links">
+      <a href="#" onclick="return false;">Mentions légales</a>
+      <a href="https://www.cnil.fr/fr/rgpd-de-quoi-parle-t-on" target="_blank">RGPD</a>
+      <a href="https://www.cnil.fr" target="_blank">CNIL</a>
+    </div>
+  </div>
+</footer>
+<div class="lightbox" id="lightbox" onclick="closeLightbox()"><img id="lbImg" src="" alt=""><button onclick="closeLightbox()">✕</button></div>
+<script src="main.js"></script>
+</body>
+</html>

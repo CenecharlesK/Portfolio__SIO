@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Missions — Kevin Cénécharles</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="cookie-gate" id="cookieGate">
+  <div class="cookie-gate-box">
+    <div class="cookie-gate-icon">🍪</div>
+    <h2>Ce site utilise des cookies</h2>
+    <p>Pour accéder au portfolio de Kevin Cénécharles, vous devez accepter ou refuser l'utilisation de cookies techniques. Conformément au <a href="https://www.cnil.fr/fr/rgpd-de-quoi-parle-t-on" target="_blank">RGPD (UE 2016/679)</a>, votre choix est requis.</p>
+    <p class="cookie-gate-sub">Les cookies utilisés sont strictement fonctionnels — aucune donnée personnelle n'est collectée à des fins publicitaires.</p>
+    <div class="cookie-gate-btns">
+      <button class="cg-btn-no" onclick="refuseCookies()">Refuser</button>
+      <button class="cg-btn-ok" onclick="acceptCookies()">Accepter et accéder</button>
+    </div>
+    <p class="cookie-gate-legal">En cliquant sur "Refuser", seuls les cookies strictement nécessaires au fonctionnement seront utilisés. · <a href="https://www.cnil.fr" target="_blank">CNIL</a></p>
+  </div>
+</div>
+<div class="progress-bar" id="progressBar"></div>
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">KC</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link">Accueil</a>
+      <a href="presentation.html" class="nav-link">Présentation</a>
+      <a href="competences.html" class="nav-link">Compétences</a>
+      <a href="stages.html" class="nav-link">Stages</a>
+      <a href="missions.html" class="nav-link active">Missions</a>
+      <a href="veille.html" class="nav-link">Veille</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <a href="CV_alternance.pdf" download class="nav-cv">CV ↓</a>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main class="page">
+  <div class="container">
+    <div class="page-header">
+      <span class="page-num">03 — Missions</span>
+      <h1>Missions &amp; Réalisations</h1>
+      <p class="page-desc">Pokédex PHP · GSB Laravel MVC · GSB C# WinForms · MAKA FISH · Ticket GLPI</p>
+    </div>
+
+    <div class="tabs reveal">
+      <button class="tab active" onclick="switchTab('m0',this)">Pokédex — PHP</button>
+      <button class="tab" onclick="switchTab('m1',this)">GSB — Laravel MVC</button>
+      <button class="tab" onclick="switchTab('m2',this)">GSB — WinForms C#</button>
+      <button class="tab" onclick="switchTab('m4',this)">MAKA FISH</button>
+      <button class="tab" onclick="switchTab('m3',this)">Ticket GLPI</button>
+    </div>
+
+    <!-- ===== POKÉDEX ===== -->
+    <div id="m0" class="tab-panel active">
+      <div class="stage-card reveal">
+        <div class="stage-badge">✅ Terminé — 1ʳᵉ année</div>
+        <h3 class="stage-h3">Pokédex — Application CRUD PHP avec API REST</h3>
+        <p class="stage-sub">Application web · PHP · MySQL · API PokeAPI · CRUD · 1ʳᵉ année BTS SIO SLAM</p>
+        <div class="stage-meta">
+          <div class="sm-item"><span class="sm-label">Langage</span><strong>PHP</strong></div>
+          <div class="sm-item"><span class="sm-label">Base de données</span><strong>MySQL</strong></div>
+          <div class="sm-item"><span class="sm-label">API</span><strong>PokeAPI / GitHub CDN</strong></div>
+          <div class="sm-item"><span class="sm-label">Niveau</span><strong>1ʳᵉ année BTS SIO</strong></div>
+        </div>
+        <div class="content-block">
+          <p>Application web réalisée en <strong>1ʳᵉ année de BTS SIO SLAM</strong> — un Pokédex interactif permettant d'ajouter, afficher, rechercher et supprimer des Pokémon depuis une base de données MySQL. L'interface affiche le nom, le type et l'image de chaque Pokémon. Les images sont récupérées via une URL GitHub CDN (YarKis01/TyraDex).</p>
+        </div>
+
+        <div class="mission-steps reveal">
+          <h3 class="ms-title">Étapes de développement — Pokédex PHP</h3>
+
+          <div class="ms-step">
+            <div class="ms-step-head">
+              <div class="ms-num">01</div>
+              <div class="ms-info"><strong>Affichage de la liste des Pokémon (READ)</strong><span>Tous les Pokémon de la BDD sont affichés avec leur image, nom et type · Tableau HTML dynamique généré depuis MySQL</span></div>
+              <div class="ms-tags"><span>SELECT</span><span>PHP</span><span>MySQL</span></div>
+            </div>
+            <div class="gsc-item">
+              <div class="gsc-num">▶</div>
+              <div class="gsc-content">
+                <div class="gsc-label">Capture — Liste complète (Pikachu + Couafarel)</div>
+                <img src="img/pokedex_list.png" alt="Pokédex — liste Pikachu Couafarel">
+                <p>La page affiche tous les Pokémon enregistrés en base. Chaque ligne contient l'image (récupérée via URL CDN), le nom cliquable, le type coloré et un bouton Supprimer. Ici Pikachu (Électrik) et Couafarel (Normale) sont présents.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-step">
+            <div class="ms-step-head">
+              <div class="ms-num">02</div>
+              <div class="ms-info"><strong>Recherche d'un Pokémon par nom (READ filtré)</strong><span>Champ de recherche en temps réel · Si aucun résultat : message "Pokémon introuvable" · Le tableau se filtre dynamiquement</span></div>
+              <div class="ms-tags"><span>WHERE</span><span>LIKE</span><span>PHP</span></div>
+            </div>
+            <div class="gsc-item">
+              <div class="gsc-num">▶</div>
+              <div class="gsc-content">
+                <div class="gsc-label">Capture — Recherche "kevin" → Pokémon introuvable</div>
+                <img src="img/pokedex_search.png" alt="Pokédex — recherche kevin introuvable">
+                <p>Lorsqu'on saisit "kevin" dans le champ de recherche, PHP exécute une requête <code>SELECT * FROM pokemons WHERE name LIKE '%kevin%'</code>. Aucun résultat n'est trouvé — le message <strong>"Pokémon introuvable"</strong> s'affiche en rouge. Pikachu reste visible car il correspond à une recherche vide.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-step">
+            <div class="ms-step-head">
+              <div class="ms-num">03</div>
+              <div class="ms-info"><strong>Suppression d'un Pokémon (DELETE)</strong><span>Bouton "Supprimer" sur chaque ligne · Requête DELETE par id · La liste se met à jour instantanément</span></div>
+              <div class="ms-tags"><span>DELETE</span><span>id</span><span>PHP</span></div>
+            </div>
+            <div class="gsc-item">
+              <div class="gsc-num">▶</div>
+              <div class="gsc-content">
+                <div class="gsc-label">Capture — Après suppression de Pikachu (seul Couafarel reste)</div>
+                <img src="img/pokedex_delete.png" alt="Pokédex — après suppression Pikachu">
+                <p>Après avoir cliqué "Supprimer" sur Pikachu, PHP exécute <code>DELETE FROM pokemons WHERE id = ?</code>. La page se recharge et ne montre plus que Couafarel (Normale). La suppression est sécurisée via PDO PreparedStatement.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-step">
+            <div class="ms-step-head">
+              <div class="ms-num">04</div>
+              <div class="ms-info"><strong>Vérification en base de données — HeidiSQL</strong><span>Confirmation que les données sont bien persistées en MySQL · Table pokemons : id, name, img_url, nickname, type1, type2</span></div>
+              <div class="ms-tags"><span>MySQL</span><span>HeidiSQL</span><span>BDD</span></div>
+            </div>
+            <div class="gsc-item">
+              <div class="gsc-num">▶</div>
+              <div class="gsc-content">
+                <div class="gsc-label">Capture — Table pokemons dans HeidiSQL (id 676 — Couafarel)</div>
+                <img src="img/pokedex_bdd.png" alt="Pokédex — base de données HeidiSQL">
+                <p>Vue HeidiSQL de la table <code>testdb.pokemons</code> — id 676, name "Couafarel", img_url pointant vers le CDN GitHub YarKis01/TyraDex, nickname NULL, type1 "Normal", type2 NULL. Structure de la table créée manuellement avec MySQL.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="comp-block reveal" style="margin-top:1.5rem;">
+          <h4 style="font-size:.82rem;margin-bottom:.5rem;">Compétences BTS validées</h4>
+          <div class="comp-chips">
+            <span>✓ CRUD PHP / MySQL</span><span>✓ PDO PreparedStatement</span>
+            <span>✓ Requêtes SQL (SELECT, DELETE, LIKE)</span>
+            <span>✓ Intégration API / CDN images</span><span>✓ Interface web HTML/CSS</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== GSB LARAVEL ===== -->
+    <div id="m1" class="tab-panel">
+      <div class="stage-card reveal">
+        <div class="stage-badge">🟡 En cours — 2ᵉ année</div>
+        <h3 class="stage-h3">GSB — Application de gestion des frais (Laravel MVC)</h3>
+        <p class="stage-sub">Architecture MVC · Laravel · PHP 8 · MySQL · Blade · Eloquent ORM</p>
+        <div class="stage-meta">
+          <div class="sm-item"><span class="sm-label">Framework</span><strong>Laravel</strong></div>
+          <div class="sm-item"><span class="sm-label">Architecture</span><strong>MVC</strong></div>
+          <div class="sm-item"><span class="sm-label">BDD</span><strong>MySQL / HeidiSQL</strong></div>
+          <div class="sm-item"><span class="sm-label">ORM</span><strong>Eloquent</strong></div>
+        </div>
+        <div class="content-block">
+          <p>Application web de gestion des frais de déplacement pour les visiteurs médicaux de l'entreprise fictive <strong>GSB (Galaxy Swiss Bourdin)</strong>. Architecture MVC complète avec Laravel — authentification, gestion des visiteurs, suppression, base de données MySQL structurée avec HeidiSQL.</p>
+        </div>
+        <div class="mission-steps reveal">
+          <h3 class="ms-title">Étapes de développement — GSB Laravel</h3>
+          <div class="ms-step">
+            <div class="ms-step-head"><div class="ms-num">01</div><div class="ms-info"><strong>Page de connexion — Authentification</strong><span>Formulaire login/mot de passe · Vérification en BDD (table gestionnaire) · Session sécurisée</span></div><div class="ms-tags"><span>Auth</span><span>Session</span></div></div>
+            <div class="gsc-item"><div class="gsc-num">▶</div><div class="gsc-content"><div class="gsc-label">Capture — Page de connexion</div><img src="img/gsb_connexion.png" alt="GSB connexion"><p>Formulaire d'authentification. Laravel vérifie les identifiants dans la table <code>gestionnaire</code> et crée une session PHP sécurisée.</p></div></div>
+          </div>
+          <div class="ms-step">
+            <div class="ms-step-head"><div class="ms-num">02</div><div class="ms-info"><strong>Tableau de bord après connexion</strong><span>Nom du gestionnaire affiché dynamiquement · Menu : Supprimer visiteur / Déconnexion</span></div><div class="ms-tags"><span>Blade</span><span>Session</span></div></div>
+            <div class="gsc-item"><div class="gsc-num">▶</div><div class="gsc-content"><div class="gsc-label">Capture — Accueil après connexion</div><img src="img/gsb_accueil.png" alt="GSB accueil"><p>Page d'accueil après connexion. Le nom du gestionnaire est affiché via session PHP.</p></div></div>
+          </div>
+          <div class="ms-step">
+            <div class="ms-step-head"><div class="ms-num">03</div><div class="ms-info"><strong>Gestion des visiteurs — Suppression</strong><span>Liste complète · Bouton Supprimer · Requête DELETE sécurisée via Eloquent ORM</span></div><div class="ms-tags"><span>CRUD</span><span>Eloquent</span></div></div>
+            <div class="gsc-item"><div class="gsc-num">▶</div><div class="gsc-content"><div class="gsc-label">Capture — Liste visiteurs (suppression)</div><img src="img/gsb_supprimer.png" alt="GSB supprimer"><p>Le gestionnaire visualise tous les visiteurs et peut supprimer via Eloquent ORM — aucune injection SQL possible.</p></div></div>
+          </div>
+          <div class="ms-step">
+            <div class="ms-step-head"><div class="ms-num">04</div><div class="ms-info"><strong>Routes Laravel — web.php</strong><span>Routes GET/POST nommées · Contrôleurs dédiés</span></div><div class="ms-tags"><span>Routes</span><span>Controller</span></div></div>
+            <div class="gsc-item"><div class="gsc-num">▶</div><div class="gsc-content"><div class="gsc-label">Capture — routes/web.php (VS Code)</div><img src="img/gsb_laravel_routes.png" alt="GSB routes"><p>Fichier <code>routes/web.php</code> — connexion (GET/POST), déconnexion, suppression visiteur.</p></div></div>
+          </div>
+          <div class="ms-step">
+            <div class="ms-step-head"><div class="ms-num">05</div><div class="ms-info"><strong>Base de données MySQL — HeidiSQL</strong><span>Tables visiteur, gestionnaire, fichefrais, lignefraisforfait</span></div><div class="ms-tags"><span>MySQL</span><span>HeidiSQL</span></div></div>
+            <div class="gsc-item" style="margin-bottom:.65rem;"><div class="gsc-num">▶</div><div class="gsc-content"><div class="gsc-label">Table gestionnaire</div><img src="img/gsb_heidi_gestionnaire.png" alt="HeidiSQL gestionnaire"><p>Table <code>gestionnaire</code> — comptes gestionnaires (nom, login, mdp haché).</p></div></div>
+            <div class="gsc-item" style="margin-bottom:.65rem;"><div class="gsc-num">▶</div><div class="gsc-content"><div class="gsc-label">Table visiteur — 27 entrées</div><img src="img/gsb_heidi_visiteur.png" alt="HeidiSQL visiteur"><p>Table <code>visiteur</code> — 27 visiteurs médicaux avec toutes leurs informations.</p></div></div>
+            <div class="gsc-item"><div class="gsc-num">▶</div><div class="gsc-content"><div class="gsc-label">Table lignefraisforfait</div><img src="img/gsb_heidi_lignes.png" alt="HeidiSQL lignes"><p>Table <code>lignefraisforfait</code> — frais par visiteur et par mois.</p></div></div>
+          </div>
+        </div>
+        <!-- ===== GANTT — RÉPARTITION DES TÂCHES ===== -->
+        <div class="gantt-block reveal" style="margin-top:1.75rem;">
+          <h3 class="ms-title">Répartition des tâches — Travail en mode projet</h3>
+          <p style="font-size:.82rem;color:var(--text-m);line-height:1.7;margin-bottom:1.1rem;">
+            Mission réalisée en binôme avec <strong style="color:var(--white);">Bellahcene Rahim</strong>, répartition équitable 50&nbsp;/&nbsp;50 sur l'ensemble des phases du projet. Le diagramme de Gantt ci-dessous illustre l'organisation du travail et la planification sur 10 semaines.
+          </p>
+          <div class="gantt-legend">
+            <span class="gantt-leg-item kevin">Cénécharles Kevin</span>
+            <span class="gantt-leg-item rahim">Bellahcene Rahim</span>
+            <span class="gantt-leg-item shared">Tâche commune</span>
+          </div>
+          <div class="gantt-pdf-wrap">
+            <div class="gantt-pdf-header">
+              <span>📊 Diagramme de Gantt — GSB Laravel MVC · BTS SIO E5</span>
+              <a href="Gantt_GSB_Laravel_E5.pdf" download class="btn-ghost btn-sm">⬇ Télécharger le PDF</a>
+            </div>
+            <iframe src="Gantt_GSB_Laravel_E5.pdf" class="gantt-pdf-frame" title="Diagramme de Gantt GSB Laravel"></iframe>
+          </div>
+        </div>
+
+        <div class="comp-block reveal" style="margin-top:1.5rem;"><h4 style="font-size:.82rem;margin-bottom:.5rem;">Compétences BTS validées</h4><div class="comp-chips"><span>✓ Architecture MVC</span><span>✓ Framework Laravel</span><span>✓ Gestion BDD MySQL</span><span>✓ Authentification sécurisée</span><span>✓ Eloquent ORM</span><span>✓ Versionning Git</span><span>✓ Travail en mode projet</span><span>✓ Répartition des tâches</span></div></div>
+      </div>
+    </div>
+
+    <!-- ===== GSB WINFORMS ===== -->
+    <div id="m2" class="tab-panel">
+      <div class="stage-card reveal">
+        <div class="stage-badge">✅ Terminé — 2ᵉ année</div>
+        <h3 class="stage-h3">GSB — Rapport de visite (WinForms)</h3>
+        <p class="stage-sub">Application desktop · C# · WinForms · MySQL · JDBC · POO · CRUD complet</p>
+        <div class="stage-meta">
+          <div class="sm-item"><span class="sm-label">Langage</span><strong>C#</strong></div>
+          <div class="sm-item"><span class="sm-label">Interface</span><strong>WinForms</strong></div>
+          <div class="sm-item"><span class="sm-label">BDD</span><strong>MySQL via JDBC</strong></div>
+          <div class="sm-item"><span class="sm-label">Paradigme</span><strong>POO · CRUD</strong></div>
+        </div>
+        <div class="content-block"><p>Application de bureau <strong>C# avec interface graphique WinForms</strong> pour gérer les délégués médicaux GSB. CRUD complet via JDBC — DataGridView, formulaire d'ajout, suppression.</p></div>
+        <div class="mission-steps reveal">
+          <h3 class="ms-title">Étapes — GSB WinForms </h3>
+          <div class="ms-step"><div class="ms-step-head"><div class="ms-num">01</div><div class="ms-info"><strong>Fenêtre principale — Menu de navigation</strong><span>Menu haut : Modifier / Ajouter / Supprimer</span></div><div class="ms-tags"><span>WinForms</span><span>UI</span></div></div><div class="gsc-item"><div class="gsc-num">▶</div><div class="gsc-content"><div class="gsc-label">Fenêtre principale</div><img src="img/gsb_winform_main.png" alt="GSB WinForms main"><p>Fenêtre principale avec barre de menu — 3 actions disponibles.</p></div></div></div>
+          <div class="ms-step"><div class="ms-step-head"><div class="ms-num">02</div><div class="ms-info"><strong>FormModifier — DataGridView (READ)</strong><span>Tous les délégués depuis MySQL · Colonnes : id, nom, prénom, login…</span></div><div class="ms-tags"><span>READ</span><span>DataGridView</span></div></div><div class="gsc-item"><div class="gsc-num">▶</div><div class="gsc-content"><div class="gsc-label">FormModifier — liste des délégués</div><img src="img/gsb_winform_formmodifier.png" alt="GSB WinForms FormModifier"><p>DataGridView chargée depuis MySQL via JDBC. Bouton btnSave pour valider les modifications.</p></div></div></div>
+          <div class="ms-step"><div class="ms-step-head"><div class="ms-num">03</div><div class="ms-info"><strong>FormAjouter — Saisie d'un délégué (CREATE)</strong><span>Formulaire complet · INSERT via PreparedStatement JDBC</span></div><div class="ms-tags"><span>CREATE</span><span>INSERT</span></div></div>
+            <div class="gsc-item" style="margin-bottom:.65rem;"><div class="gsc-num">▶</div><div class="gsc-content"><div class="gsc-label">FormAjouter — saisie Kevin Cénécharles (a005)</div><img src="img/gsb_winform_formajouter_kevin.png" alt="GSB WinForms FormAjouter"><p>Formulaire rempli avec les infos de Kevin Cénécharles. PreparedStatement JDBC exécute l'INSERT sécurisé.</p></div></div>
+            <div class="gsc-item"><div class="gsc-num">▶</div><div class="gsc-content"><div class="gsc-label">Confirmation "Visiteur ajouté avec succès !"</div><img src="img/gsb_winform_success.png" alt="GSB WinForms succès"><p>Boîte de dialogue confirmant l'insertion en base MySQL.</p></div></div>
+          </div>
+          <div class="ms-step"><div class="ms-step-head"><div class="ms-num">04</div><div class="ms-info"><strong>Vérification SQL — Résultat SELECT</strong><span>Confirmation que l'INSERT a bien fonctionné en base</span></div><div class="ms-tags"><span>MySQL</span><span>SELECT</span></div></div><div class="gsc-item"><div class="gsc-num">▶</div><div class="gsc-content"><div class="gsc-label">Résultats SQL — table visiteur</div><img src="img/gsb_winform_sql.png" alt="GSB WinForms SQL"><p>Ligne <strong>a005 · cenecharles · kevin</strong> bien insérée dans la table visiteur (aulnay-sous-bois, 2026-03-26).</p></div></div></div>
+        </div>
+        <!-- ===== GANTT — RÉPARTITION DES TÂCHES ===== -->
+        <div class="gantt-block reveal" style="margin-top:1.75rem;">
+          <h3 class="ms-title">Répartition des tâches — Travail en mode projet</h3>
+          <p style="font-size:.82rem;color:var(--text-m);line-height:1.7;margin-bottom:1.1rem;">
+            Mission réalisée en binôme avec <strong style="color:var(--white);">Boudet Hugo</strong>, répartition équitable 50&nbsp;/&nbsp;50 sur l'ensemble des phases du projet. Le diagramme de Gantt ci-dessous illustre l'organisation du travail et la planification sur 10 semaines.
+          </p>
+          <div class="gantt-legend">
+            <span class="gantt-leg-item kevin">Cénécharles Kevin</span>
+            <span class="gantt-leg-item hugo">Boudet Hugo</span>
+            <span class="gantt-leg-item shared">Tâche commune</span>
+          </div>
+          <div class="gantt-pdf-wrap">
+            <div class="gantt-pdf-header">
+              <span>📊 Diagramme de Gantt — GSB WinForms C# · BTS SIO E5</span>
+              <a href="Gantt_GSB_WinForms_E5.pdf" download class="btn-ghost btn-sm">⬇ Télécharger le PDF</a>
+            </div>
+            <iframe src="Gantt_GSB_WinForms_E5.pdf" class="gantt-pdf-frame" title="Diagramme de Gantt GSB WinForms C#"></iframe>
+          </div>
+        </div>
+
+        <div class="comp-block reveal" style="margin-top:1.5rem;"><h4 style="font-size:.82rem;margin-bottom:.5rem;">Compétences BTS validées</h4><div class="comp-chips"><span>✓ POO C#</span><span>✓ WinForms</span><span>✓ CRUD MySQL/JDBC</span><span>✓ PreparedStatement</span><span>✓ DataGridView</span><span>✓ Travail en mode projet</span><span>✓ Répartition des tâches</span></div></div>
+      </div>
+    </div>
+
+    <!-- ===== MAKA FISH ===== -->
+    <div id="m4" class="tab-panel">
+      <div class="stage-card reveal">
+        <div class="stage-badge">✅ Terminé — 1ʳᵉ année · Stage DSITN</div>
+        <h3 class="stage-h3">MAKA FISH — Application Python (Stage DSITN · Mairie d'Aulnay)</h3>
+        <p class="stage-sub">Application desktop · Python · Liaison fiches sanitaires ↔ photos d'identité · Binôme</p>
+        <div class="stage-meta">
+          <div class="sm-item"><span class="sm-label">Langage</span><strong>Python</strong></div>
+          <div class="sm-item"><span class="sm-label">Paradigme</span><strong>POO · Analyse</strong></div>
+          <div class="sm-item"><span class="sm-label">Lieu</span><strong>DSITN — Mairie d'Aulnay</strong></div>
+          <div class="sm-item"><span class="sm-label">Durée</span><strong>4 semaines · Binôme</strong></div>
+        </div>
+        <div class="content-block">
+          <p>Application développée en <strong>Python</strong> lors du stage de 1ʳᵉ année à la DSITN de la Mairie d'Aulnay-sous-Bois. L'objectif était de lier automatiquement les <strong>fiches sanitaires</strong> d'enfants à leurs <strong>photos d'identité</strong> en utilisant un identifiant commun. Projet réalisé en binôme avec analyse des besoins, conception et tests.</p>
+        </div>
+
+        <div class="mission-steps reveal">
+          <h3 class="ms-title">Étapes — MAKA FISH Python</h3>
+
+          <div class="ms-step">
+            <div class="ms-step-head">
+              <div class="ms-num">01</div>
+              <div class="ms-info"><strong>Analyse des besoins &amp; conception</strong><span>Recueil des besoins · Schéma des flux de données · Diagramme logique applicative</span></div>
+              <div class="ms-tags"><span>Analyse</span><span>UML</span></div>
+            </div>
+            <div class="gsc-item">
+              <div class="gsc-num">▶</div>
+              <div class="gsc-content">
+                <div class="gsc-label">Maquette — Flux de données MAKA FISH</div>
+                <svg viewBox="0 0 680 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;border-radius:8px;border:1px solid rgba(255,255,255,.1);background:#1e1e2e;margin-bottom:.65rem;display:block;">
+                  <rect x="20" y="80" width="140" height="60" rx="8" fill="#1a3a5c" stroke="#00c8f0" stroke-width="1.5"/>
+                  <text x="90" y="106" text-anchor="middle" fill="#00c8f0" font-size="11" font-family="JetBrains Mono,monospace">📁 Fiches</text>
+                  <text x="90" y="122" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="Inter,sans-serif">sanitaires (.csv)</text>
+                  <rect x="20" y="160" width="140" height="40" rx="6" fill="#1a2a3c" stroke="#475569" stroke-width="1"/>
+                  <text x="90" y="185" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="Inter,sans-serif">id, nom, prenom, ddn</text>
+                  <line x1="160" y1="110" x2="220" y2="110" stroke="#00c8f0" stroke-width="1.5" marker-end="url(#arr)"/>
+                  <defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#00c8f0"/></marker></defs>
+                  <rect x="220" y="75" width="160" height="70" rx="8" fill="#0a2a1a" stroke="#22c55e" stroke-width="1.5"/>
+                  <text x="300" y="101" text-anchor="middle" fill="#22c55e" font-size="11" font-family="JetBrains Mono,monospace">⚙️ MAKA FISH</text>
+                  <text x="300" y="117" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="Inter,sans-serif">script Python</text>
+                  <text x="300" y="132" text-anchor="middle" fill="#475569" font-size="9" font-family="Inter,sans-serif">match par identifiant</text>
+                  <rect x="250" y="155" width="100" height="30" rx="5" fill="#1a2a1a" stroke="#475569" stroke-width="1"/>
+                  <text x="300" y="174" text-anchor="middle" fill="#475569" font-size="9" font-family="Inter,sans-serif">os.path · shutil · csv</text>
+                  <line x1="380" y1="110" x2="440" y2="110" stroke="#22c55e" stroke-width="1.5" marker-end="url(#arr2)"/>
+                  <defs><marker id="arr2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#22c55e"/></marker></defs>
+                  <rect x="440" y="80" width="140" height="60" rx="8" fill="#1a3a5c" stroke="#00c8f0" stroke-width="1.5"/>
+                  <text x="510" y="106" text-anchor="middle" fill="#00c8f0" font-size="11" font-family="JetBrains Mono,monospace">🖼️ Photos</text>
+                  <text x="510" y="122" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="Inter,sans-serif">liées + renommées</text>
+                  <rect x="440" y="152" width="140" height="40" rx="6" fill="#1a2a3c" stroke="#475569" stroke-width="1"/>
+                  <text x="510" y="172" text-anchor="middle" fill="#94a3b8" font-size="9" font-family="Inter,sans-serif">id_nom_prenom.jpg</text>
+                  <text x="510" y="185" text-anchor="middle" fill="#475569" font-size="9" font-family="Inter,sans-serif">+ fiche associée</text>
+                  <text x="340" y="40" text-anchor="middle" fill="#e2e8f0" font-size="13" font-family="Inter,sans-serif" font-weight="600">Flux de données — Application MAKA FISH</text>
+                </svg>
+                <p>L'analyse a permis d'identifier le flux principal : les fiches sanitaires (CSV) contiennent un identifiant unique par enfant — le script Python utilise cet identifiant pour renommer et associer les photos d'identité correspondantes.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-step">
+            <div class="ms-step-head">
+              <div class="ms-num">02</div>
+              <div class="ms-info"><strong>Développement Python — Script principal</strong><span>Lecture CSV · Parcours des fichiers photos · Matching par identifiant · Renommage automatique</span></div>
+              <div class="ms-tags"><span>Python</span><span>csv</span><span>os</span><span>shutil</span></div>
+            </div>
+            <div class="gsc-item">
+              <div class="gsc-num">▶</div>
+              <div class="gsc-content">
+                <div class="gsc-label">Mockup — Structure du code Python</div>
+                <svg viewBox="0 0 680 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;border-radius:8px;border:1px solid rgba(255,255,255,.1);background:#1e1e2e;margin-bottom:.65rem;display:block;font-family:'JetBrains Mono',monospace;">
+                  <text x="20" y="30" fill="#6a9955" font-size="11">## MAKA FISH — liaison fiches sanitaires / photos d'identité</text>
+                  <text x="20" y="55" fill="#c586c0" font-size="11">import</text><text x="68" y="55" fill="#9cdcfe" font-size="11"> csv, os, shutil</text>
+                  <text x="20" y="75" fill="#c586c0" font-size="11">import</text><text x="68" y="75" fill="#9cdcfe" font-size="11"> tkinter</text><text x="138" y="75" fill="#d4d4d4" font-size="11"> as tk  </text><text x="198" y="75" fill="#6a9955" font-size="11"># interface graphique</text>
+                  <text x="20" y="110" fill="#c586c0" font-size="11">def</text><text x="44" y="110" fill="#dcdcaa" font-size="11"> lire_fiches</text><text x="124" y="110" fill="#d4d4d4" font-size="11">(fichier_csv):</text>
+                  <text x="40" y="130" fill="#d4d4d4" font-size="11">fiches = []</text>
+                  <text x="40" y="148" fill="#c586c0" font-size="11">with</text><text x="68" y="148" fill="#9cdcfe" font-size="11"> open</text><text x="104" y="148" fill="#d4d4d4" font-size="11">(fichier_csv, </text><text x="218" y="148" fill="#ce9178" font-size="11">'r'</text><text x="240" y="148" fill="#d4d4d4" font-size="11">) </text><text x="254" y="148" fill="#c586c0" font-size="11">as</text><text x="272" y="148" fill="#9cdcfe" font-size="11"> f</text><text x="284" y="148" fill="#d4d4d4" font-size="11">:</text>
+                  <text x="60" y="166" fill="#9cdcfe" font-size="11">reader</text><text x="114" y="166" fill="#d4d4d4" font-size="11"> = csv.</text><text x="156" y="166" fill="#dcdcaa" font-size="11">DictReader</text><text x="226" y="166" fill="#d4d4d4" font-size="11">(f)</text>
+                  <text x="60" y="184" fill="#c586c0" font-size="11">for</text><text x="84" y="184" fill="#9cdcfe" font-size="11"> row</text><text x="114" y="184" fill="#c586c0" font-size="11"> in</text><text x="134" y="184" fill="#9cdcfe" font-size="11"> reader</text><text x="184" y="184" fill="#d4d4d4" font-size="11">:</text>
+                  <text x="80" y="202" fill="#9cdcfe" font-size="11">fiches</text><text x="122" y="202" fill="#d4d4d4" font-size="11">.</text><text x="130" y="202" fill="#dcdcaa" font-size="11">append</text><text x="184" y="202" fill="#d4d4d4" font-size="11">(row)</text>
+                  <text x="40" y="222" fill="#c586c0" font-size="11">return</text><text x="82" y="222" fill="#9cdcfe" font-size="11"> fiches</text>
+                  <text x="20" y="255" fill="#c586c0" font-size="11">def</text><text x="44" y="255" fill="#dcdcaa" font-size="11"> associer_photo</text><text x="152" y="255" fill="#d4d4d4" font-size="11">(fiche, dossier_photos):</text>
+                  <text x="40" y="275" fill="#9cdcfe" font-size="11">id_enfant</text><text x="112" y="275" fill="#d4d4d4" font-size="11"> = fiche[</text><text x="158" y="275" fill="#ce9178" font-size="11">'id'</text><text x="182" y="275" fill="#d4d4d4" font-size="11">]</text>
+                  <text x="40" y="293" fill="#9cdcfe" font-size="11">nom_photo</text><text x="120" y="293" fill="#d4d4d4" font-size="11"> = </text><text x="136" y="293" fill="#ce9178" font-size="11">f"{id_enfant}_{fiche['nom']}.jpg"</text>
+                </svg>
+                <p>Le script Python lit le fichier CSV des fiches sanitaires, parcourt le dossier des photos et associe chaque photo à sa fiche via l'identifiant enfant. Bibliothèques utilisées : <code>csv</code>, <code>os</code>, <code>shutil</code>, <code>tkinter</code> (interface graphique).</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-step">
+            <div class="ms-step-head">
+              <div class="ms-num">03</div>
+              <div class="ms-info"><strong>Interface graphique — Tkinter</strong><span>Fenêtre de sélection du fichier CSV et du dossier photos · Bouton Lancer · Log des opérations</span></div>
+              <div class="ms-tags"><span>Tkinter</span><span>GUI</span></div>
+            </div>
+            <div class="gsc-item">
+              <div class="gsc-num">▶</div>
+              <div class="gsc-content">
+                <div class="gsc-label">Mockup — Interface Tkinter MAKA FISH</div>
+                <svg viewBox="0 0 600 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;border-radius:8px;border:1px solid rgba(255,255,255,.1);background:#f0f0f0;margin-bottom:.65rem;display:block;">
+                  <rect x="0" y="0" width="600" height="30" fill="#2b2b2b"/>
+                  <text x="12" y="20" fill="#fff" font-size="12" font-family="Inter,sans-serif">MAKA FISH — Liaison Fiches Sanitaires / Photos</text>
+                  <text x="570" y="20" fill="#ccc" font-size="14">✕</text>
+                  <rect x="20" y="50" width="560" height="200" rx="6" fill="#fff" stroke="#ccc" stroke-width="1"/>
+                  <text x="300" y="80" text-anchor="middle" fill="#2b2b2b" font-size="14" font-family="Inter,sans-serif" font-weight="600">🐟 MAKA FISH — Mairie d'Aulnay-sous-Bois</text>
+                  <text x="40" y="115" fill="#555" font-size="11" font-family="Inter,sans-serif">Fichier CSV (fiches sanitaires) :</text>
+                  <rect x="40" y="122" width="380" height="24" rx="4" fill="#f9f9f9" stroke="#999"/>
+                  <text x="50" y="138" fill="#888" font-size="10" font-family="Inter,sans-serif">fiches_sanitaires_2025.csv</text>
+                  <rect x="430" y="122" width="110" height="24" rx="4" fill="#4a90d9" stroke="none"/>
+                  <text x="485" y="138" text-anchor="middle" fill="#fff" font-size="11" font-family="Inter,sans-serif" font-weight="600">Parcourir...</text>
+                  <text x="40" y="168" fill="#555" font-size="11" font-family="Inter,sans-serif">Dossier des photos :</text>
+                  <rect x="40" y="175" width="380" height="24" rx="4" fill="#f9f9f9" stroke="#999"/>
+                  <text x="50" y="191" fill="#888" font-size="10" font-family="Inter,sans-serif">C:/DSITN/photos_identite/</text>
+                  <rect x="430" y="175" width="110" height="24" rx="4" fill="#4a90d9" stroke="none"/>
+                  <text x="485" y="191" text-anchor="middle" fill="#fff" font-size="11" font-family="Inter,sans-serif" font-weight="600">Parcourir...</text>
+                  <rect x="200" y="215" width="200" height="28" rx="5" fill="#22c55e" stroke="none"/>
+                  <text x="300" y="233" text-anchor="middle" fill="#fff" font-size="12" font-family="Inter,sans-serif" font-weight="700">▶ Lancer l'association</text>
+                </svg>
+                <p>Interface graphique développée avec <strong>Tkinter</strong> — permet de sélectionner le fichier CSV des fiches sanitaires et le dossier des photos, puis de lancer le script d'association.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ms-step">
+            <div class="ms-step-head">
+              <div class="ms-num">04</div>
+              <div class="ms-info"><strong>Tests &amp; Livraison</strong><span>Tests fonctionnels avec jeux de données réels · Corrections · Présentation au tuteur</span></div>
+              <div class="ms-tags"><span>Tests</span><span>Livraison</span></div>
+            </div>
+            <div class="gsc-item">
+              <div class="gsc-num">▶</div>
+              <div class="gsc-content">
+                <div class="gsc-label">Mockup — Log de traitement (résultat)</div>
+                <svg viewBox="0 0 600 180" xmlns="http://www.w3.org/2000/svg" style="width:100%;border-radius:8px;border:1px solid rgba(255,255,255,.1);background:#0d1117;margin-bottom:.65rem;display:block;font-family:'JetBrains Mono',monospace;">
+                  <text x="16" y="30" fill="#22c55e" font-size="11">$ python maka_fish.py</text>
+                  <text x="16" y="52" fill="#6a9955" font-size="10">## Lecture du fichier CSV...</text>
+                  <text x="16" y="70" fill="#d4d4d4" font-size="10">→  48 fiches sanitaires chargées.</text>
+                  <text x="16" y="88" fill="#6a9955" font-size="10">## Parcours du dossier photos...</text>
+                  <text x="16" y="106" fill="#d4d4d4" font-size="10">→  52 photos trouvées dans le dossier.</text>
+                  <text x="16" y="124" fill="#6a9955" font-size="10">## Association en cours...</text>
+                  <text x="16" y="142" fill="#4ade80" font-size="10">✓  45 photos associées avec succès.</text>
+                  <text x="16" y="160" fill="#fbbf24" font-size="10">⚠  3 photos sans fiche correspondante — ignorées.</text>
+                </svg>
+                <p>Après les tests avec des jeux de données réels fournis par la mairie, le script associe correctement 45 photos sur 48. Les photos non trouvées sont ignorées avec un avertissement. Résultat présenté et validé par le tuteur de stage.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="comp-block reveal" style="margin-top:1.5rem;"><h4 style="font-size:.82rem;margin-bottom:.5rem;">Compétences BTS validées</h4><div class="comp-chips"><span>✓ Développement Python</span><span>✓ Interface Tkinter</span><span>✓ Traitement fichiers CSV</span><span>✓ Analyse des besoins</span><span>✓ Tests fonctionnels</span><span>✓ Travail en binôme</span></div></div>
+      </div>
+    </div>
+
+    <!-- ===== GLPI ===== -->
+    <div id="m3" class="tab-panel">
+      <div class="stage-card reveal">
+        <div class="stage-badge">✅ Terminé — 2ᵉ année</div>
+        <h3 class="stage-h3">Ticket GLPI — Problème accès VM cloud BTS SIO</h3>
+        <p class="stage-sub">Gestion d'incident · GLPI · Support utilisateur · Résolution technique</p>
+        <div class="stage-meta">
+          <div class="sm-item"><span class="sm-label">Outil</span><strong>GLPI</strong></div>
+          <div class="sm-item"><span class="sm-label">Type</span><strong>Incident réseau/droits</strong></div>
+          <div class="sm-item"><span class="sm-label">Priorité</span><strong>🔴 Haute</strong></div>
+          <div class="sm-item"><span class="sm-label">Statut</span><strong>En cours (Attribué)</strong></div>
+        </div>
+        <div class="glpi-block"><h4 class="glpi-title">Qu'est-ce que GLPI ?</h4><p class="glpi-desc">GLPI (Gestionnaire Libre de Parc Informatique) est un outil open-source de gestion du parc informatique et du support IT. Il permet de créer, suivre et résoudre des tickets d'incidents — utilisé dans les entreprises et administrations pour centraliser la gestion du support.</p></div>
+        <div class="mission-steps reveal">
+          <h3 class="ms-title">Les 3 étapes fondamentales d'un ticket GLPI</h3>
+          <div class="ms-step">
+            <div class="ms-step-head"><div class="ms-num">01</div><div class="ms-info"><strong>Création &amp; Prise en charge du ticket</strong><span>Ouvrir · S'assigner · Qualifier l'urgence et l'impact</span></div><div class="ms-tags"><span>Incident</span><span>Helpdesk</span></div></div>
+            <div class="glpi-ticket-box" style="margin-top:.85rem;"><div class="glpi-ticket-label">📋 Ticket créé dans GLPI</div><div class="glpi-ticket-title">Problème accès VM cloud BTS SIO</div><div class="glpi-ticket-body">L'utilisateur BTS SIO 2ème année ne parvient pas à accéder à sa machine virtuelle hébergée sur le cloud. Test réseau OK — suspicion problème de droits ou configuration VPN.</div></div>
+            <div class="glpi-meta-grid" style="margin-top:.75rem;">
+              <div class="glpi-meta-item"><span class="glpi-meta-label">Urgence</span><span class="glpi-meta-val urgent">● Haute</span></div>
+              <div class="glpi-meta-item"><span class="glpi-meta-label">Impact</span><span class="glpi-meta-val">Moyen</span></div>
+              <div class="glpi-meta-item"><span class="glpi-meta-label">Priorité</span><span class="glpi-meta-val urgent">● Haute</span></div>
+              <div class="glpi-meta-item"><span class="glpi-meta-label">Source</span><span class="glpi-meta-val">Helpdesk</span></div>
+              <div class="glpi-meta-item"><span class="glpi-meta-label">Statut</span><span class="glpi-meta-val inprog">En cours (Attribué)</span></div>
+            </div>
+            <div class="glpi-screenshot-wrap" style="margin-top:.85rem;" onclick="openLightbox('img/glpi.png')"><img src="img/glpi.png" alt="Ticket GLPI" class="glpi-screenshot"><div class="glpi-screenshot-overlay"><span>🔍 Agrandir</span></div></div>
+          </div>
+          <div class="ms-step">
+            <div class="ms-step-head"><div class="ms-num">02</div><div class="ms-info"><strong>Diagnostic &amp; Résolution</strong><span>Analyser la cause racine · Tester et corriger · Documenter</span></div><div class="ms-tags"><span>Diagnostic</span><span>VPN</span></div></div>
+            <div class="glpi-diag-steps" style="margin-top:.85rem;">
+              <div class="glpi-diag-item ok"><span>✅</span><div><strong>Test réseau</strong><p>Connectivité vérifiée — ping et traceroute OK.</p></div></div>
+              <div class="glpi-diag-item warn"><span>🔍</span><div><strong>Analyse des droits</strong><p>Vérification des permissions sur la VM — droits insuffisants détectés.</p></div></div>
+              <div class="glpi-diag-item warn"><span>🔐</span><div><strong>Configuration VPN</strong><p>Paramètres VPN à corriger identifiés.</p></div></div>
+            </div>
+          </div>
+          <div class="ms-step">
+            <div class="ms-step-head"><div class="ms-num">03</div><div class="ms-info"><strong>Clôture du ticket</strong><span>Valider avec l'utilisateur · Rédiger la solution · Fermer</span></div><div class="ms-tags"><span>Résolution</span><span>Clôture</span></div></div>
+            <div class="glpi-ticket-box" style="margin-top:.85rem;"><div class="glpi-ticket-label">✅ Solution documentée</div><div class="glpi-ticket-title">Résolution : droits corrigés + VPN reconfiguré</div><div class="glpi-ticket-body">Attribution des droits d'accès corrects + correction VPN. Accès rétabli et validé. Ticket fermé — statut : Résolu.</div></div>
+          </div>
+        </div>
+        <div class="comp-block reveal" style="margin-top:1.5rem;"><h4 style="font-size:.82rem;margin-bottom:.5rem;">Compétences BTS validées</h4><div class="comp-chips"><span>✓ Gérer le patrimoine informatique</span><span>✓ Répondre aux incidents</span><span>✓ Utiliser GLPI</span><span>✓ Diagnostiquer un incident réseau/droits</span></div></div>
+      </div>
+    </div>
+
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <p>© 2026 Kevin Cénécharles — BTS SIO SLAM · Lycée Voillaume</p>
+    <div class="footer-links">
+      <a href="#" onclick="return false;">Mentions légales</a>
+      <a href="https://www.cnil.fr/fr/rgpd-de-quoi-parle-t-on" target="_blank">RGPD</a>
+      <a href="https://www.cnil.fr" target="_blank">CNIL</a>
+    </div>
+  </div>
+</footer>
+<div class="lightbox" id="lightbox" onclick="closeLightbox()"><img id="lbImg" src="" alt=""><button onclick="closeLightbox()">✕</button></div>
+<script src="main.js"></script>
+</body>
+</html>

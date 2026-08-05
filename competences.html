@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compétences — Kevin Cénécharles</title>
+  <meta name="description" content="Stack technique de Kevin Cénécharles : PHP, Laravel, Java, Python, C#, MySQL. Certifications CNIL RGPD et AFP × Google News Initiative.">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="cookie-gate" id="cookieGate">
+  <div class="cookie-gate-box">
+    <div class="cookie-gate-icon">🍪</div>
+    <h2>Ce site utilise des cookies</h2>
+    <p>Pour accéder au portfolio de Kevin Cénécharles, votre choix est requis. Conformément au <a href="https://www.cnil.fr/fr/rgpd-de-quoi-parle-t-on" target="_blank">RGPD</a>.</p>
+    <p class="cookie-gate-sub">Cookies strictement fonctionnels — aucune donnée à des fins publicitaires.</p>
+    <div class="cookie-gate-btns">
+      <button class="cg-btn-no" onclick="refuseCookies()">Refuser</button>
+      <button class="cg-btn-ok" onclick="acceptCookies()">Accepter et accéder</button>
+    </div>
+    <p class="cookie-gate-legal"><a href="https://www.cnil.fr" target="_blank">CNIL</a> · <a href="https://www.cnil.fr/fr/rgpd-de-quoi-parle-t-on" target="_blank">RGPD UE 2016/679</a></p>
+  </div>
+</div>
+
+<div class="progress-bar" id="progressBar"></div>
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">KC</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link">Accueil</a>
+      <a href="presentation.html" class="nav-link">À propos</a>
+      <a href="competences.html" class="nav-link active">Compétences</a>
+      <a href="stages.html" class="nav-link">Stages</a>
+      <a href="missions.html" class="nav-link">Projets</a>
+      <a href="veille.html" class="nav-link">Veille</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <a href="CV_alternance.pdf" download class="nav-cv">CV ↓</a>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main class="page">
+  <div class="container">
+    <div class="page-header">
+      <span class="page-num">01 — Compétences</span>
+      <h1>Technologies &amp; Compétences</h1>
+      <p class="page-desc">Stack technique acquise en BTS SIO SLAM · Certifications · Tableau de compétences</p>
+    </div>
+
+    <div class="tabs reveal">
+      <button class="tab active" onclick="switchTab('c1',this)">Stack technique</button>
+      <button class="tab" onclick="switchTab('c2',this)">Certifications</button>
+      <button class="tab" onclick="switchTab('c3',this)">Tableau BTS SIO</button>
+    </div>
+
+    <!-- STACK TECHNIQUE -->
+    <div id="c1" class="tab-panel active">
+
+      <div class="skill-group reveal" style="margin-bottom:1.5rem;">
+        <h3>Niveau de maîtrise</h3>
+        <div class="sbar-list">
+          <div class="sbar" data-level="82"><div class="sbar-top"><strong>PHP 8 &amp; Laravel (MVC)</strong><span>82%</span></div><div class="sbar-track"><div class="sbar-fill"></div></div></div>
+          <div class="sbar" data-level="80"><div class="sbar-top"><strong>HTML5 / CSS3 / JavaScript</strong><span>80%</span></div><div class="sbar-track"><div class="sbar-fill"></div></div></div>
+          <div class="sbar" data-level="75"><div class="sbar-top"><strong>MySQL &amp; PDO</strong><span>75%</span></div><div class="sbar-track"><div class="sbar-fill"></div></div></div>
+          <div class="sbar" data-level="68"><div class="sbar-top"><strong>Java (POO)</strong><span>68%</span></div><div class="sbar-track"><div class="sbar-fill"></div></div></div>
+          <div class="sbar" data-level="65"><div class="sbar-top"><strong>Python</strong><span>65%</span></div><div class="sbar-track"><div class="sbar-fill"></div></div></div>
+          <div class="sbar" data-level="60"><div class="sbar-top"><strong>C# &amp; WinForms / ADO.NET</strong><span>60%</span></div><div class="sbar-track"><div class="sbar-fill"></div></div></div>
+          <div class="sbar" data-level="58"><div class="sbar-top"><strong>Git &amp; GitHub</strong><span>58%</span></div><div class="sbar-track"><div class="sbar-fill"></div></div></div>
+          <div class="sbar" data-level="55"><div class="sbar-top"><strong>Sécurité web (XSS / CSRF)</strong><span>55%</span></div><div class="sbar-track"><div class="sbar-fill"></div></div></div>
+        </div>
+      </div>
+
+      <div class="skills-grid reveal">
+
+        <div class="skill-group">
+          <h3>Développement Frontend</h3>
+          <div class="tools-list">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>Responsive design</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Développement Backend</h3>
+          <div class="tools-list">
+            <span>PHP 8 (MVC)</span>
+            <span>Laravel</span>
+            <span>Python</span>
+            <span>Java</span>
+            <span>C#</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Bases de données &amp; Sécurité</h3>
+          <div class="tools-list">
+            <span>MySQL 8</span>
+            <span>PDO</span>
+            <span>MySQLi</span>
+            <span>SQL Server</span>
+            <span>Protection XSS / CSRF</span>
+            <span>Validation formulaires</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Architecture &amp; Méthodes</h3>
+          <div class="tools-list">
+            <span>MVC</span>
+            <span>POO</span>
+            <span>CRUD</span>
+            <span>API REST</span>
+            <span>Tests &amp; débogage</span>
+            <span>Documentation technique</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Outils &amp; Environnement</h3>
+          <div class="tools-list">
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>VS Code</span>
+            <span>Visual Studio 2022</span>
+            <span>HeidiSQL</span>
+            <span>Looping</span>
+            <span>GLPI</span>
+            <span>Laragon</span>
+            <span>XAMPP</span>
+            <span>Composer</span>
+            <span>JDBC</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Langues</h3>
+          <div class="lang-list">
+            <div class="lang-item"><span>🇫🇷 Français</span><span class="lang-lvl">C2 — Natif</span></div>
+            <div class="lang-item"><span>🇬🇧 Anglais</span><span class="lang-lvl">B1 — Intermédiaire</span></div>
+            <div class="lang-item"><span>🇪🇸 Espagnol</span><span class="lang-lvl">A2 — Bases</span></div>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Soft Skills</h3>
+          <div class="tools-list">
+            <span>Autonomie</span>
+            <span>Rigueur</span>
+            <span>Travail en équipe</span>
+            <span>Analyse</span>
+            <span>Communication</span>
+            <span>Veille technologique</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- CERTIFICATIONS -->
+    <div id="c2" class="tab-panel">
+
+      <!-- CNIL RGPD -->
+      <div class="cnil-block reveal">
+        <div class="cert-card-header">
+          <div class="cert-org-logo">🔒</div>
+          <div>
+            <div class="cert-org-name">CNIL</div>
+            <div class="cert-org-full">Commission Nationale de l'Informatique et des Libertés</div>
+          </div>
+        </div>
+        <div class="cert-module-badge">MODULE 1</div>
+        <h3 style="font-size:1rem;font-weight:700;color:var(--white);margin-bottom:.5rem;">LE RGPD ET SES NOTIONS CLÉS</h3>
+        <p style="font-size:.82rem;color:var(--text-m);margin-bottom:1rem;">Formation officielle de la CNIL sur le Règlement Général sur la Protection des Données (RGPD — UE 2016/679). Obtenu avec un score de 93%.</p>
+        <div class="cert-score-row">
+          <div><div class="cert-score-num">93%</div><div class="cert-score-label">Score obtenu</div></div>
+          <div class="cert-badges">
+            <span class="cert-badge">✓ Mention Succès</span>
+            <span class="cert-badge">✓ Formation officielle CNIL</span>
+            <span class="cert-badge">✓ 3 déc. 2024</span>
+          </div>
+        </div>
+
+        <div class="cert-steps">
+          <h4 style="font-size:.78rem;font-weight:700;color:var(--white);margin-bottom:.5rem;">Ce que couvre cette certification — étape par étape</h4>
+          <div class="cert-step">
+            <span class="cert-step-num">1</span>
+            <div><strong>Définition des données personnelles</strong><p>Toute information permettant d'identifier une personne (nom, email, IP, photo…). Distinction données ordinaires / sensibles.</p></div>
+          </div>
+          <div class="cert-step">
+            <span class="cert-step-num">2</span>
+            <div><strong>Principes fondamentaux du RGPD</strong><p>Licéité, loyauté, transparence, minimisation des données, exactitude, limitation de conservation.</p></div>
+          </div>
+          <div class="cert-step">
+            <span class="cert-step-num">3</span>
+            <div><strong>Droits des personnes concernées</strong><p>Accès, rectification, effacement (oubli), portabilité, opposition. Applicables dans toutes les applications que je développe.</p></div>
+          </div>
+          <div class="cert-step">
+            <span class="cert-step-num">4</span>
+            <div><strong>Obligations des responsables de traitement</strong><p>Tenue du registre, désignation DPO si nécessaire, notification en cas de violation sous 72h à la CNIL.</p></div>
+          </div>
+          <div class="cert-step">
+            <span class="cert-step-num">5</span>
+            <div><strong>Sanctions et contrôle CNIL</strong><p>Jusqu'à 20 millions € ou 4% du CA mondial. Application sur ce portfolio : cookies, mentions légales, HTTPS.</p></div>
+          </div>
+        </div>
+
+        <div class="cert-pdf-wrap" style="margin-top:1.25rem;">
+          <div class="cert-pdf-header">
+            <h4>📄 Attestation officielle CNIL</h4>
+            <div style="display:flex;gap:.5rem;flex-wrap:wrap">
+              <a href="Certificat_CNIL_RGPD.pdf" target="_blank" class="btn-primary btn-sm">Ouvrir ↗</a>
+              <a href="Certificat_CNIL_RGPD.pdf" download class="btn-ghost btn-sm">Télécharger ↓</a>
+            </div>
+          </div>
+          <iframe src="Certificat_CNIL_RGPD.pdf" width="100%" height="380" title="Attestation CNIL" style="border:none;display:block;"></iframe>
+        </div>
+      </div>
+
+      <!-- AFP -->
+      <div class="cnil-block reveal" style="margin-top:1.5rem;">
+        <div class="cert-card-header">
+          <div class="cert-org-logo" style="background:var(--blue-dim);border-color:rgba(91,141,239,.25);">📰</div>
+          <div>
+            <div class="cert-org-name" style="display:flex;align-items:center;gap:.5rem">
+              <span style="font-size:.8rem;font-weight:900;padding:.2rem .6rem;background:#0a0a0a;color:#fff;border-radius:4px">AFP</span>
+              <span style="font-size:.72rem;color:var(--text-m)">× Google News Initiative</span>
+            </div>
+            <div class="cert-org-full">MOOC Module 1 — Recherche avancée &amp; Fact-checking</div>
+          </div>
+        </div>
+        <div class="cert-module-badge" style="background:var(--blue-dim);color:var(--blue);border-color:rgba(91,141,239,.25);">MOOC MODULE 1</div>
+        <h3 style="font-size:1rem;font-weight:700;color:var(--white);margin-bottom:.5rem;">Affinez vos recherches pour n'obtenir que ce dont vous avez besoin</h3>
+        <p style="font-size:.82rem;color:var(--text-m);margin-bottom:1rem;">Formation AFP × Google News Initiative sur la vérification de l'information et le fact-checking numérique.</p>
+        <div class="cert-badges">
+          <span class="cert-badge" style="background:var(--blue-dim);color:var(--blue);border-color:rgba(91,141,239,.25);">✓ Émis le 9 avril 2025</span>
+          <span class="cert-badge" style="background:var(--blue-dim);color:var(--blue);border-color:rgba(91,141,239,.25);">✓ Formateur : Sophie Nicholson (AFP)</span>
+          <span class="cert-badge" style="background:var(--blue-dim);color:var(--blue);border-color:rgba(91,141,239,.25);">✓ ID : qyeavaen23</span>
+        </div>
+
+        <div class="cert-steps" style="margin-top:1rem;">
+          <h4 style="font-size:.78rem;font-weight:700;color:var(--white);margin-bottom:.5rem;">Ce que couvre cette formation — étape par étape</h4>
+          <div class="cert-step">
+            <span class="cert-step-num" style="background:var(--blue);">1</span>
+            <div><strong>Techniques de recherche avancée</strong><p>Utilisation des opérateurs Google (site:, filetype:, inurl:…) pour cibler des sources précises et fiables.</p></div>
+          </div>
+          <div class="cert-step">
+            <span class="cert-step-num" style="background:var(--blue);">2</span>
+            <div><strong>Vérification des sources</strong><p>Comment identifier la crédibilité d'une source : auteur, date, contexte, sources primaires vs secondaires.</p></div>
+          </div>
+          <div class="cert-step">
+            <span class="cert-step-num" style="background:var(--blue);">3</span>
+            <div><strong>Lutte contre la désinformation</strong><p>Identifier les fake news, vérifier les images virales, distinguer information et opinion.</p></div>
+          </div>
+          <div class="cert-step">
+            <span class="cert-step-num" style="background:var(--blue);">4</span>
+            <div><strong>Application en veille BTS SIO</strong><p>Ces techniques sont directement utilisées dans ma veille sur le Ballon Connecté dans le Rugby.</p></div>
+          </div>
+        </div>
+
+        <div class="cert-pdf-wrap" style="margin-top:1.25rem;">
+          <div class="cert-pdf-header">
+            <h4>📄 Certificat AFP × Google News Initiative</h4>
+            <div style="display:flex;gap:.5rem;flex-wrap:wrap">
+              <a href="Cenecharles_Kevin_mooc_AFP_module1.pdf" target="_blank" class="btn-primary btn-sm">Ouvrir ↗</a>
+              <a href="Cenecharles_Kevin_mooc_AFP_module1.pdf" download class="btn-ghost btn-sm">Télécharger ↓</a>
+            </div>
+          </div>
+          <iframe src="Cenecharles_Kevin_mooc_AFP_module1.pdf" width="100%" height="320" title="Certificat AFP" style="border:none;display:block;"></iframe>
+        </div>
+      </div>
+    </div>
+
+    <!-- TABLEAU BTS SIO -->
+    <div id="c3" class="tab-panel">
+      <div class="table-section reveal">
+        <h2>Tableau des compétences BTS SIO SLAM — Preuves et projets associés</h2>
+        <p style="font-size:.8rem;color:var(--text-m);margin-bottom:1.25rem;">Basé sur le tableau de synthèse des réalisations professionnelles (Session 2026 · N° candidat 2600000)</p>
+        <div class="table-wrap">
+          <table class="comp-table">
+            <thead>
+              <tr><th>Réalisation</th><th>Compétences validées</th><th>Période</th><th>Statut</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Portfolio BTS SIO SLAM (ce site)</td><td>Patrimoine · Présence en ligne · Mode projet · Mise à disposition · Dév. pro</td><td>Sept 2024 – Mars 2026</td><td><span class="lvl ok">✓ Acquis</span></td></tr>
+              <tr><td>Application CRUD MVC — PHP 8 / MySQL (Pokédex)</td><td>Patrimoine · Mode projet · Mise à disposition</td><td>Oct 2024 – Jan 2025</td><td><span class="lvl ok">✓ Acquis</span></td></tr>
+              <tr><td>GSB — Application Laravel MVC (gestion de frais)</td><td>Patrimoine · Mode projet · Mise à disposition</td><td>Nov 2024 – Mars 2026</td><td><span class="lvl prog">En cours</span></td></tr>
+              <tr><td>GSB — Application C# / WinForms (gestion des visiteurs)</td><td>Patrimoine · Mode projet · Mise à disposition</td><td>Fév – Juin 2025</td><td><span class="lvl ok">✓ Acquis</span></td></tr>
+              <tr><td>Jeu vidéo 2D — Python / Pygame</td><td>Mise à disposition</td><td>Oct – Déc 2024</td><td><span class="lvl ok">✓ Acquis</span></td></tr>
+              <tr><td>Veille — Ballon Connecté dans le Rugby</td><td>Répondre aux incidents · Dév. professionnel</td><td>Sept 2024 – Mars 2026</td><td><span class="lvl ok">✓ Acquis</span></td></tr>
+              <tr><td>Certification CNIL — RGPD Module 1 (93%)</td><td>Répondre aux incidents · Dév. professionnel</td><td>3 déc. 2024</td><td><span class="lvl ok">✓ Acquis</span></td></tr>
+              <tr><td>Certification AFP × Google News Initiative</td><td>Répondre aux incidents · Dév. professionnel</td><td>9 avr. 2025</td><td><span class="lvl ok">✓ Acquis</span></td></tr>
+              <tr><td>Gestion des incidents — GLPI (VM cloud)</td><td>Patrimoine · Incidents · Mise à disposition</td><td>Sept 2024 – Mars 2026</td><td><span class="lvl ok">✓ Acquis</span></td></tr>
+              <tr><td>Stage 1A — DSITN · Mairie Aulnay (MAKA FISH)</td><td>Toutes les 6 compétences du bloc</td><td>Juin 2025</td><td><span class="lvl ok">✓ Acquis</span></td></tr>
+              <tr><td>Stage 2A — SAPOSTULE · MANAYAN (e-commerce)</td><td>Patrimoine · Incidents · Présence en ligne · Mode projet · Mise à dispo · Dév. pro</td><td>Jan – Mars 2026</td><td><span class="lvl ok">✓ Acquis</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p>© 2026 Kevin Cénécharles — BTS SIO SLAM · Lycée Voillaume</p>
+    <div class="footer-links">
+      <a href="#" onclick="return false;">Mentions légales</a>
+      <a href="https://www.cnil.fr/fr/rgpd-de-quoi-parle-t-on" target="_blank">RGPD</a>
+      <a href="https://www.cnil.fr" target="_blank">CNIL</a>
+    </div>
+  </div>
+</footer>
+<div class="lightbox" id="lightbox" onclick="closeLightbox()"><img id="lbImg" src="" alt=""><button onclick="closeLightbox()">✕</button></div>
+<script src="main.js"></script>
+</body>
+</html>
